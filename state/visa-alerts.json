@@ -218,5 +218,45 @@
   "date": "2026-11-28",
   "country": "AL",
   "url": "https://e-albania.al"
+ },
+ {
+  "id": "diff-ab4a16964d850f17",
+  "kind": "difference",
+  "date": "2026-11-29",
+  "country": "KZ",
+  "why": "The page gives China 14 days of visa-free stay, while the app puts China in the 30-day group and leaves it out of the 14-day group.",
+  "where": "sources/pathways/KZ.json (kz-visa-free)",
+  "app": "China is listed among the visa-free countries that get up to 30 days. Only India, Iran, Hong Kong and Macao are given 14 days.",
+  "page": "citizens of India, Iran and China will be able to enter and stay in Kazakhstan without visa for up to 14 calendar days from the moment of border crossing",
+  "url": "https://www.gov.kz/memleket/entities/mfa-london/press/article/details/7002?directionId=5279&lang=en"
+ },
+ {
+  "id": "diff-2956a9a2f593514f",
+  "kind": "difference",
+  "date": "2026-11-29",
+  "country": "NG",
+  "why": "The page says R2 and R3 employment visa holders enter on the STR visa and then apply for CERPAC after arrival, which contradicts the app's note.",
+  "where": "sources/pathways/NG.json (ng-str-employment-trv)",
+  "app": "NIS says e-CERPAC for R2A and R3A is processed before you enter, so there is no post-arrival regularization.",
+  "page": "Enter Nigeria on the STR (Subject to Regularization) visa. Submit an application for a Residence Permit (CERPAC) to the Nigeria Immigration Service",
+  "url": "https://immigration.gov.ng/info-center/"
+ },
+ {
+  "id": "diff-16a5d4016d319abc",
+  "kind": "difference",
+  "date": "2026-11-29",
+  "country": "NG",
+  "why": "The page puts regularization and the CERPAC after entry into Nigeria, and it does not mention e-CERPAC being processed before entry.",
+  "where": "sources/pathways/NG.json (ng-str-employment-trv)",
+  "app": "NIS says e-CERPAC for R2A and R3A is processed before you enter, so no post-arrival regularization",
+  "page": "Enter Nigeria and Regularize status, obtaining CERPAC (Combined Expatriate Residence Permit and Aliens Card).",
+  "url": "https://immigration.gov.ng/info-center/employment-visa-expatriate-r2a/"
+ },
+ {
+  "id": "moved-4bc667937bcbeace-2026-11",
+  "kind": "moved",
+  "date": "2026-11-29",
+  "country": "GY",
+  "url": "https://moha.gov.gy/"
  }
 ]
