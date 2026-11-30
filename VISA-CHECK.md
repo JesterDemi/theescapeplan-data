@@ -1,35 +1,29 @@
-# Visa watch, 2026-11-29
+# Visa watch, 2026-11-30
 
-Pages checked today: 231 (1843 watched in total, each one weekly). Changed since their last check: 76. Compared by Claude: 20.
+Pages checked today: 205 (1843 watched in total, each one weekly). Changed since their last check: 85. Compared by Claude: 20.
 
 Claude key: working.
 
-56 changed page(s) will be compared first thing tomorrow (daily limit of 20 comparisons).
+65 changed page(s) will be compared first thing tomorrow (daily limit of 20 comparisons).
 
 ## Possible differences to review
 
 Nothing was changed. Open each page, confirm, then fix the file named in **Where** if the app is wrong.
 
-### KZ: The page gives China 14 days of visa-free stay, while the app puts China in the 30-day group and leaves it out of the 14-day group.
-- **Where:** sources/pathways/KZ.json (kz-visa-free)
-- **App says:** China is listed among the visa-free countries that get up to 30 days. Only India, Iran, Hong Kong and Macao are given 14 days.
-- **Page says:** "citizens of India, Iran and China will be able to enter and stay in Kazakhstan without visa for up to 14 calendar days from the moment of border crossing"
-- **Page:** https://www.gov.kz/memleket/entities/mfa-london/press/article/details/7002?directionId=5279&lang=en
+### NZ: The page says the no-NZeTA exemption applies to Australian citizens, while Australian permanent residents normally need an NZeTA.
+- **Where:** sources/pathways/NZ.json (nz-australian-citizens)
+- **App says:** Australian citizens and permanent residents on an Australian passport need neither a visa nor an NZeTA to visit New Zealand (route named 'no visa, no NZeTA').
+- **Page says:** "If you are an Australian permanent resident, you will normally need a New Zealand Electronic Travel Authority (NZeTA) before you travel"
+- **Page:** https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/australian-citizens-and-permanent-residents-travelling-to-new-zealand/
 
-### NG: The page says R2 and R3 employment visa holders enter on the STR visa and then apply for CERPAC after arrival, which contradicts the app's note.
-- **Where:** sources/pathways/NG.json (ng-str-employment-trv)
-- **App says:** NIS says e-CERPAC for R2A and R3A is processed before you enter, so there is no post-arrival regularization.
-- **Page says:** "Enter Nigeria on the STR (Subject to Regularization) visa. Submit an application for a Residence Permit (CERPAC) to the Nigeria Immigration Service"
-- **Page:** https://immigration.gov.ng/info-center/
-
-### NG: The page puts regularization and the CERPAC after entry into Nigeria, and it does not mention e-CERPAC being processed before entry.
-- **Where:** sources/pathways/NG.json (ng-str-employment-trv)
-- **App says:** NIS says e-CERPAC for R2A and R3A is processed before you enter, so no post-arrival regularization
-- **Page says:** "Enter Nigeria and Regularize status, obtaining CERPAC (Combined Expatriate Residence Permit and Aliens Card)."
-- **Page:** https://immigration.gov.ng/info-center/employment-visa-expatriate-r2a/
+### NZ: The page gives the 80% processing time as 2.5 weeks, not 2 weeks.
+- **Where:** sources/pathways/NZ.json (nz-visitor-visa)
+- **App says:** INZ says 80% are processed within 2 weeks.
+- **Page says:** "80% within 2.5 weeks"
+- **Page:** https://www.immigration.govt.nz/visas/visitor-visa/
 
 ## Pages that no longer look right
 
 These links now show something else (moved page, error or login). Find the new official page and update the link.
 
-- GY: https://moha.gov.gy/
+- TW: https://www.immigration.gov.tw/5475/

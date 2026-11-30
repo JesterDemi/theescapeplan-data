@@ -258,5 +258,148 @@
   "date": "2026-11-29",
   "country": "GY",
   "url": "https://moha.gov.gy/"
+ },
+ {
+  "id": "diff-58152fd4dd8e0752",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "NZ",
+  "why": "The page says the no-NZeTA exemption applies to Australian citizens, while Australian permanent residents normally need an NZeTA.",
+  "where": "sources/pathways/NZ.json (nz-australian-citizens)",
+  "app": "Australian citizens and permanent residents on an Australian passport need neither a visa nor an NZeTA to visit New Zealand (route named 'no visa, no NZeTA').",
+  "page": "If you are an Australian permanent resident, you will normally need a New Zealand Electronic Travel Authority (NZeTA) before you travel",
+  "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/australian-citizens-and-permanent-residents-travelling-to-new-zealand/"
+ },
+ {
+  "id": "diff-5d7ff0cfcf2d5058",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "NZ",
+  "why": "The page gives the 80% processing time as 2.5 weeks, not 2 weeks.",
+  "where": "sources/pathways/NZ.json (nz-visitor-visa)",
+  "app": "INZ says 80% are processed within 2 weeks.",
+  "page": "80% within 2.5 weeks",
+  "url": "https://www.immigration.govt.nz/visas/visitor-visa/"
+ },
+ {
+  "id": "pass-IQ-EG-F-2026-11-30",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "EG",
+  "why": "IQ passport to Egypt: the weekly data changed from e-visa to visa-free. The app says e-visa",
+  "where": "Passport data for IQ passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "e-visa",
+  "page": "visa-free",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Iraqi_citizens"
+ },
+ {
+  "id": "pass-IR-PH-E-2026-11-30",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "PH",
+  "why": "IR passport to Philippines: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for IR passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa (59 days), \"59 Days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Iranian_citizens"
+ },
+ {
+  "id": "pass-JO-AZ-F-2026-11-30",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "AZ",
+  "why": "JO passport to Azerbaijan: the weekly data changed from e-visa to visa-free. The app says e-visa",
+  "where": "Passport data for JO passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "e-visa (30 days)",
+  "page": "visa-free (90 days), \"90 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Jordanian_citizens"
+ },
+ {
+  "id": "pass-ME-TR-R-2026-11-30",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "TR",
+  "why": "ME passport to Turkey: the weekly data changed from visa-free to visa required. The app says visa-free",
+  "where": "Passport data for ME passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa-free (90 days)",
+  "page": "visa required",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Montenegrin_citizens"
+ },
+ {
+  "id": "pass-RS-PH-E-2026-11-30",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "PH",
+  "why": "RS passport to Philippines: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for RS passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Serbian_citizens"
+ },
+ {
+  "id": "pass-RS-ZA-T-2026-11-30",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "ZA",
+  "why": "RS passport to South Africa: the weekly data changed from visa required to online travel authorization (ETA). The app says visa required",
+  "where": "Passport data for RS passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "online travel authorization (ETA) (90 days), \"90 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Serbian_citizens"
+ },
+ {
+  "id": "pass-RU-CF-E-2026-11-30",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "CF",
+  "why": "RU passport to Central African Republic: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for RU passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+ },
+ {
+  "id": "pass-RU-KW-A-2026-11-30",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "KW",
+  "why": "RU passport to Kuwait: the weekly data changed from visa required to visa on arrival. The app says visa required",
+  "where": "Passport data for RU passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "visa on arrival",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+ },
+ {
+  "id": "pass-RU-LS-E-2026-11-30",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "LS",
+  "why": "RU passport to Lesotho: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for RU passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+ },
+ {
+  "id": "pass-RU-ML-E-2026-11-30",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "ML",
+  "why": "RU passport to Mali: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for RU passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+ },
+ {
+  "id": "pass-more-2026-11-30",
+  "kind": "difference",
+  "date": "2026-11-30",
+  "country": "",
+  "why": "3 more new passport disagreements today",
+  "where": "PASSPORT-CHECK.md in the data repo",
+  "app": "-",
+  "page": "-",
+  "url": "https://github.com/JesterDemi/theescapeplan-data/blob/main/PASSPORT-CHECK.md"
  }
 ]
