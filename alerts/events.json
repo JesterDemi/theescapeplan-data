@@ -1,1 +1,12 @@
-[]
+[
+ {
+  "id": "adv-om-2026-12-01-CA2",
+  "type": "advisory",
+  "code": "OM",
+  "date": "2026-12-01T23:04:25.621Z",
+  "title": "Government of Canada changed its advice for Oman (Level 3 to 2)",
+  "body": "Government of Canada: Level 3 to Level 2 (Exercise a high degree of caution). Latest update: Risk level section – Exercise a high degree of caution in Oman, avoid all travel to the border with Yemen; Safety and security section – updated information on tensions in the Middle East",
+  "link": "https://travel.gc.ca/destinations/oman",
+  "levelNow": 3
+ }
+]
