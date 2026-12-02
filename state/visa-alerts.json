@@ -401,5 +401,34 @@
   "app": "-",
   "page": "-",
   "url": "https://github.com/JesterDemi/theescapeplan-data/blob/main/PASSPORT-CHECK.md"
+ },
+ {
+  "id": "diff-4588045d704d8668",
+  "kind": "difference",
+  "date": "2026-12-02",
+  "country": "NL",
+  "why": "The page limits work to occasional work that supports the stay, and it also rules out self-employment, so work is not unrestricted.",
+  "where": "sources/pathways/NL.json (nl-working-holiday)",
+  "app": "rights.work is \"any\", meaning the permit holder may do any kind of work.",
+  "page": "Work permit not required for occasional work while on WHP/WHS, other work not permitted",
+  "url": "https://ind.nl/en/residence-permits/au-pair-and-exchange/residence-permit-working-holiday"
+ },
+ {
+  "id": "diff-1608959702b680ae",
+  "kind": "difference",
+  "date": "2026-12-02",
+  "country": "AR",
+  "why": "The page requires the applicant to be inside Argentina and says nothing about applying through a consulate.",
+  "where": "sources/pathways/AR.json (ar-digital-nomad-transitory)",
+  "app": "The processing note says applying through a consulate is also possible, which implies you can apply from outside Argentina.",
+  "page": "Es necesario que te encuentres dentro del territorio de la República Argentina.",
+  "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital"
+ },
+ {
+  "id": "moved-b8a81195a1ac37c8-2026-12",
+  "kind": "moved",
+  "date": "2026-12-02",
+  "country": "SG",
+  "url": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/citizenship/singapore-citizenship-renunciation"
  }
 ]
