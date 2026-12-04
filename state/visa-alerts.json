@@ -437,5 +437,26 @@
   "date": "2026-12-03",
   "country": "TW",
   "url": "https://www.boca.gov.tw/mp-2.html"
+ },
+ {
+  "id": "moved-4db5282a6dc069c7-2026-12",
+  "kind": "moved",
+  "date": "2026-12-04",
+  "country": "ES",
+  "url": "https://www.exteriores.gob.es"
+ },
+ {
+  "id": "moved-7ce9c981e3239f18-2026-12",
+  "kind": "moved",
+  "date": "2026-12-04",
+  "country": "SA",
+  "url": "https://embassies.mofa.gov.sa/sites/canada/EN/Services/ConsulateSection/Visa/Pages/Employment.aspx"
+ },
+ {
+  "id": "moved-45af5206e22c39d1-2026-12",
+  "kind": "moved",
+  "date": "2026-12-04",
+  "country": "SN",
+  "url": "https://www.diplomatie.gouv.sn/"
  }
 ]
