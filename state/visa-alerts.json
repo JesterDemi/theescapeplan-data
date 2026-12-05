@@ -458,5 +458,34 @@
   "date": "2026-12-04",
   "country": "SN",
   "url": "https://www.diplomatie.gouv.sn/"
+ },
+ {
+  "id": "diff-347b8bd6b449aed7",
+  "kind": "difference",
+  "date": "2026-12-05",
+  "country": "MR",
+  "why": "The page lists Guinea-Bissau among the reciprocal visa-waiver countries with no diplomatic-only restriction, but the app omits it.",
+  "where": "sources/pathways/MR.json (mr-bilateral-visa-waivers)",
+  "app": "Lists the countries without a diplomatic-only note as Algeria, Tunisia, Libya, Mali, Senegal, Gambia, Niger, Cote d'Ivoire and Chad. Guinea-Bissau is not included.",
+  "page": "Guinée-Bissau",
+  "url": "https://www.diplomatie.gov.mr/fr/node/50"
+ },
+ {
+  "id": "diff-796a2d4ba6127aa0",
+  "kind": "difference",
+  "date": "2026-12-05",
+  "country": "MR",
+  "why": "The page lists Burkina Faso among the reciprocal visa-waiver countries with no diplomatic-only restriction, but the app omits it.",
+  "where": "sources/pathways/MR.json (mr-bilateral-visa-waivers)",
+  "app": "Lists the countries without a diplomatic-only note as Algeria, Tunisia, Libya, Mali, Senegal, Gambia, Niger, Cote d'Ivoire and Chad. Burkina Faso is not included.",
+  "page": "Burkina Faso",
+  "url": "https://www.diplomatie.gov.mr/fr/node/50"
+ },
+ {
+  "id": "moved-6553bc5d33177170-2026-12",
+  "kind": "moved",
+  "date": "2026-12-05",
+  "country": "VA",
+  "url": "https://www.vaticanstate.va/en/"
  }
 ]
