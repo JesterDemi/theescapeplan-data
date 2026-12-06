@@ -487,5 +487,16 @@
   "date": "2026-12-05",
   "country": "VA",
   "url": "https://www.vaticanstate.va/en/"
+ },
+ {
+  "id": "diff-16eef542703eef3a",
+  "kind": "difference",
+  "date": "2026-12-06",
+  "country": "NZ",
+  "why": "The page gives 3 weeks for 80% of applications, not 2.5 weeks.",
+  "where": "sources/pathways/NZ.json (nz-working-holiday-usa)",
+  "app": "INZ says 80% decided within 2.5 weeks.",
+  "page": "Processing time 80% within 3 weeks",
+  "url": "https://www.immigration.govt.nz/visas/usa-working-holiday-visa/"
  }
 ]
