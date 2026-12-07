@@ -498,5 +498,148 @@
   "app": "INZ says 80% decided within 2.5 weeks.",
   "page": "Processing time 80% within 3 weeks",
   "url": "https://www.immigration.govt.nz/visas/usa-working-holiday-visa/"
+ },
+ {
+  "id": "diff-f25daee3f9ef1ef4",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "MY",
+  "why": "The page's list of countries that must apply for a visa includes Myanmar, but the app's list leaves it out.",
+  "where": "sources/pathways/MY.json (my-visa-required-evisa)",
+  "app": "Visa is required for a list of about 30 countries, which does not include Myanmar.",
+  "page": "Myanmar",
+  "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement/"
+ },
+ {
+  "id": "diff-4835a4154bed49bd",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "NZ",
+  "why": "The page says Kuwait passport holders currently cannot use visa waiver travel, but the app lists them as eligible.",
+  "where": "sources/pathways/NZ.json (nz-visa-waiver-visitor)",
+  "app": "Kuwait (KW) is listed among the eligible passports, with no mention of any suspension.",
+  "page": "Visa waiver travel is temporarily suspended for people travelling on Kuwait passports.",
+  "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/"
+ },
+ {
+  "id": "diff-c6feac65450d74c5",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "SB",
+  "why": "The page gives a 3-month validity period, not 1 year.",
+  "where": "sources/pathways/SB.json (sb-tourist-visa)",
+  "app": "Valid 1 year",
+  "page": "Validity - Stay up to 3 months - valid for a period of 3 months.",
+  "url": "https://immigration.gov.sb/visitor-visa-tourist/"
+ },
+ {
+  "id": "diff-17b709aba55c51ae",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "SB",
+  "why": "The page says the visa is single entry, not multiple entry.",
+  "where": "sources/pathways/SB.json (sb-tourist-visa)",
+  "app": "Multiple entries",
+  "page": "Single entry",
+  "url": "https://immigration.gov.sb/visitor-visa-tourist/"
+ },
+ {
+  "id": "diff-00216989fe23fa86",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "TW",
+  "why": "US (and Japan) nationals only need a passport valid for the intended stay, not the 6-month validity the app lists for everyone.",
+  "where": "sources/pathways/TW.json (tw-visa-exempt)",
+  "app": "Passport must be valid at least 6 months from entry date (stated for all visa-exempt travelers, including US and Japan citizens).",
+  "page": "USA nationals who possess a passport, including an emergency passports, valid for the intended period of stay are eligible for visa-exempt entry.",
+  "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html"
+ },
+ {
+  "id": "pass-AL-CF-E-2026-12-07",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "CF",
+  "why": "AL passport to Central African Republic: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for AL passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Albanian_citizens"
+ },
+ {
+  "id": "pass-AL-CG-E-2026-12-07",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "CG",
+  "why": "AL passport to Republic of the Congo: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for AL passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Albanian_citizens"
+ },
+ {
+  "id": "pass-AL-TM-E-2026-12-07",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "TM",
+  "why": "AL passport to Turkmenistan: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for AL passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Albanian_citizens"
+ },
+ {
+  "id": "pass-AL-YE-E-2026-12-07",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "YE",
+  "why": "AL passport to Yemen: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for AL passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Albanian_citizens"
+ },
+ {
+  "id": "pass-CO-ZA-T-2026-12-07",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "ZA",
+  "why": "CO passport to South Africa: the weekly data changed from visa required to online travel authorization (ETA). The app says visa required",
+  "where": "Passport data for CO passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "online travel authorization (ETA) (90 days), \"90 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens"
+ },
+ {
+  "id": "pass-PA-VE-F-2026-12-07",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "VE",
+  "why": "PA passport to Venezuela: the weekly data changed from e-visa to visa-free. The app says visa required",
+  "where": "Passport data for PA passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "visa-free (90 days), \"90 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Panamanian_citizens"
+ },
+ {
+  "id": "pass-RU-CG-E-2026-12-07",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "CG",
+  "why": "RU passport to Republic of the Congo: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for RU passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+ },
+ {
+  "id": "pass-TN-TG-F-2026-12-07",
+  "kind": "difference",
+  "date": "2026-12-07",
+  "country": "TG",
+  "why": "TN passport to Togo: the weekly data changed from e-visa to visa-free. The app says e-visa",
+  "where": "Passport data for TN passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "e-visa (15 days)",
+  "page": "visa-free (30 days), \"30 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Tunisian_citizens"
  }
 ]
