@@ -641,5 +641,23 @@
   "app": "e-visa (15 days)",
   "page": "visa-free (30 days), \"30 days\"",
   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Tunisian_citizens"
+ },
+ {
+  "id": "diff-5f4cf4982b98a636",
+  "kind": "difference",
+  "date": "2026-12-08",
+  "country": "KZ",
+  "why": "The page gives China the 14-day limit, not the 30-day limit the app implies.",
+  "where": "sources/pathways/KZ.json (kz-visa-free)",
+  "app": "Lists China among the visa-free countries that get up to 30 days; only India, Iran, Hong Kong and Macao get 14 days.",
+  "page": "citizens of India, Iran and China will be able to enter and stay in Kazakhstan without visa for up to 14 calendar days",
+  "url": "https://www.gov.kz/memleket/entities/mfa-london/press/article/details/7002?directionId=5279&lang=en"
+ },
+ {
+  "id": "moved-4b7d9abbe58ba9ea-2026-12",
+  "kind": "moved",
+  "date": "2026-12-08",
+  "country": "MD",
+  "url": "https://igm.gov.md/en/"
  }
 ]
