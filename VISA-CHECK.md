@@ -1,29 +1,48 @@
-# Visa watch, 2026-12-08
+# Visa watch, 2026-12-09
 
-Pages checked today: 290 (1843 watched in total, each one weekly). Changed since their last check: 151. Compared by Claude: 20.
+Pages checked today: 282 (1843 watched in total, each one weekly). Changed since their last check: 150. Compared by Claude: 20.
 
 Claude key: working.
 
-131 changed page(s) will be compared first thing tomorrow (daily limit of 20 comparisons).
+130 changed page(s) will be compared first thing tomorrow (daily limit of 20 comparisons).
 
 ## Possible differences to review
 
 Nothing was changed. Open each page, confirm, then fix the file named in **Where** if the app is wrong.
 
-### KZ: The page gives China the 14-day limit, not the 30-day limit the app implies.
-- **Where:** sources/pathways/KZ.json (kz-visa-free)
-- **App says:** Lists China among the visa-free countries that get up to 30 days; only India, Iran, Hong Kong and Macao get 14 days.
-- **Page says:** "citizens of India, Iran and China will be able to enter and stay in Kazakhstan without visa for up to 14 calendar days"
-- **Page:** https://www.gov.kz/memleket/entities/mfa-london/press/article/details/7002?directionId=5279&lang=en
+### NZ: The page says the no-NZeTA exemption applies to Australian citizens, while permanent residents normally need an NZeTA.
+- **Where:** sources/pathways/NZ.json (nz-australian-citizens)
+- **App says:** Australian citizens and permanent residents need neither a visa nor an NZeTA to visit New Zealand.
+- **Page says:** "If you are an Australian permanent resident, you will normally need a New Zealand Electronic Travel Authority (NZeTA) before you travel"
+- **Page:** https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/australian-citizens-and-permanent-residents-travelling-to-new-zealand/
 
-### NG: The page has the CERPAC obtained by regularizing after entering Nigeria, and it never mentions pre-arrival e-CERPAC processing.
-- **Where:** sources/pathways/NG.json (ng-str-employment-trv)
-- **App says:** NIS says e-CERPAC for R2A and R3A is processed before you enter, so there is no post-arrival regularization.
-- **Page says:** "Enter Nigeria and Regularize status, obtaining CERPAC (Combined Expatriate Residence Permit and Aliens Card)."
-- **Page:** https://immigration.gov.ng/info-center/employment-visa-expatriate-r2a/
+### NZ: The page gives the 80% processing time as 2.5 weeks, not 2 weeks.
+- **Where:** sources/pathways/NZ.json (nz-visitor-visa)
+- **App says:** INZ says 80% are processed within 2 weeks.
+- **Page says:** "80% within 2.5 weeks"
+- **Page:** https://www.immigration.govt.nz/visas/visitor-visa/
+
+### CH: For students the page gives a permit for the length of the studies or a one-year permit, not the five-year permit the app states.
+- **Where:** sources/pathways/CH.json (ch-eu-efta-non-working)
+- **App says:** The permit lasts five years (60 months) and renews automatically, and the route covers study as well as retirement.
+- **Page says:** "Students are issued either with a residence permit for the duration of their studies or with a permit for one year"
+- **Page:** https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/living-in-switzerland-without-gainful-employment/
+
+### EE: The page gives a threshold of 4,500 EUR per month (150 EUR per day), not 3,960 EUR.
+- **Where:** sources/pathways/EE.json (ee-digital-nomad-visa)
+- **App says:** Income requirement is 3,960 EUR per month (132 EUR per day), per the Ministry of Foreign Affairs.
+- **Page says:** "Currently, the monthly income threshold is €4,500 (gross of tax)."
+- **Page:** https://www.e-resident.gov.ee/blog/posts/faqs-about-estonias-digital-nomad-visa/
+
+### EE: The page requires income evidence for the six months before applying, not three.
+- **Where:** sources/pathways/EE.json (ee-digital-nomad-visa)
+- **App says:** Income proof must cover the 3 months before you apply.
+- **Page says:** "An applicant must provide evidence of their income during the six months preceding the application."
+- **Page:** https://www.e-resident.gov.ee/blog/posts/faqs-about-estonias-digital-nomad-visa/
 
 ## Pages that no longer look right
 
 These links now show something else (moved page, error or login). Find the new official page and update the link.
 
-- MD: https://igm.gov.md/en/
+- HU: https://oif.gov.hu
+- TW: https://www.immigration.gov.tw/5475/

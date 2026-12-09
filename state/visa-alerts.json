@@ -659,5 +659,52 @@
   "date": "2026-12-08",
   "country": "MD",
   "url": "https://igm.gov.md/en/"
+ },
+ {
+  "id": "diff-dbc864a5844e4991",
+  "kind": "difference",
+  "date": "2026-12-09",
+  "country": "CH",
+  "why": "For students the page gives a permit for the length of the studies or a one-year permit, not the five-year permit the app states.",
+  "where": "sources/pathways/CH.json (ch-eu-efta-non-working)",
+  "app": "The permit lasts five years (60 months) and renews automatically, and the route covers study as well as retirement.",
+  "page": "Students are issued either with a residence permit for the duration of their studies or with a permit for one year",
+  "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/living-in-switzerland-without-gainful-employment/"
+ },
+ {
+  "id": "diff-af2582d720c168a9",
+  "kind": "difference",
+  "date": "2026-12-09",
+  "country": "EE",
+  "why": "The page gives a threshold of 4,500 EUR per month (150 EUR per day), not 3,960 EUR.",
+  "where": "sources/pathways/EE.json (ee-digital-nomad-visa)",
+  "app": "Income requirement is 3,960 EUR per month (132 EUR per day), per the Ministry of Foreign Affairs.",
+  "page": "Currently, the monthly income threshold is €4,500 (gross of tax).",
+  "url": "https://www.e-resident.gov.ee/blog/posts/faqs-about-estonias-digital-nomad-visa/"
+ },
+ {
+  "id": "diff-d7017f912770a988",
+  "kind": "difference",
+  "date": "2026-12-09",
+  "country": "EE",
+  "why": "The page requires income evidence for the six months before applying, not three.",
+  "where": "sources/pathways/EE.json (ee-digital-nomad-visa)",
+  "app": "Income proof must cover the 3 months before you apply.",
+  "page": "An applicant must provide evidence of their income during the six months preceding the application.",
+  "url": "https://www.e-resident.gov.ee/blog/posts/faqs-about-estonias-digital-nomad-visa/"
+ },
+ {
+  "id": "moved-4bfd2069785516fa-2026-12",
+  "kind": "moved",
+  "date": "2026-12-09",
+  "country": "HU",
+  "url": "https://oif.gov.hu"
+ },
+ {
+  "id": "moved-84f16315b9dfb13b-2026-12",
+  "kind": "moved",
+  "date": "2026-12-09",
+  "country": "TW",
+  "url": "https://www.immigration.gov.tw/5475/"
  }
 ]

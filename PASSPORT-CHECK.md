@@ -1,4 +1,4 @@
-# Passport cross-check, 2026-12-08
+# Passport cross-check, 2026-12-09
 
 Compared 39082 passport and country pairs with the weekly Wikipedia-based dataset (Riedel-David/Visa-requirements). They disagree on 3870 (9.9%). Most long-standing ones are differences in how the two sources label the same rule.
 
