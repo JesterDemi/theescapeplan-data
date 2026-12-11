@@ -706,5 +706,16 @@
   "date": "2026-12-09",
   "country": "TW",
   "url": "https://www.immigration.gov.tw/5475/"
+ },
+ {
+  "id": "diff-42771212655906dd",
+  "kind": "difference",
+  "date": "2026-12-11",
+  "country": "SE",
+  "why": "The page says that if you find a job you must apply for a work permit before working, so this permit does not allow unrestricted work.",
+  "where": "sources/pathways/SE.json (se-job-seeker-highly-qualified)",
+  "app": "rights.work is \"any\", meaning the permit holder may work in any job.",
+  "page": "You are not allowed to start working before you have applied for the new permit.",
+  "url": "https://migrationsverket.se/en/you-want-to-apply/work/look-for-work/look-for-work-or-start-a-business.html"
  }
 ]
