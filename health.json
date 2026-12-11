@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-10T22:55:54.646Z",
-  "feedGeneratedAt": "2026-12-10T22:49:29.521Z",
+  "checkedAt": "2026-12-11T23:38:14.906Z",
+  "feedGeneratedAt": "2026-12-11T23:34:47.895Z",
   "passportsDate": "2026-02-17",
   "passportCount": 199,
   "overrides": 7,
@@ -13,29 +13,24 @@
     "US": "ok",
     "UK": "ok",
     "CA": "ok",
-    "AU": "error: ETIMEDOUT"
+    "AU": "HTTP 403"
   },
   "costs": "worldBank ok, eurostat ok, oecd down (kept last copy)",
   "problems": [
     {
       "level": "warning",
       "area": "overrides",
-      "message": "Override cn-2026-gb-ca ends 2026-12-31 (21 days). Check whether the policy is being extended."
+      "message": "Override cn-2026-gb-ca ends 2026-12-31 (20 days). Check whether the policy is being extended."
+    },
+    {
+      "level": "warning",
+      "area": "meta",
+      "message": "Schengen/ETIAS note last checked 2026-10-26. ETIAS start date may have been announced."
     },
     {
       "level": "warning",
       "area": "links",
       "message": "Link check failed (HTTP 500): https://evisa.bj"
-    },
-    {
-      "level": "warning",
-      "area": "links",
-      "message": "Link check failed (HTTP 503): https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/departament-d-immigracio"
-    },
-    {
-      "level": "warning",
-      "area": "links",
-      "message": "Link check failed (HTTP 503): https://govern.ad/documents/d/guest/t2g027"
     },
     {
       "level": "warning",
@@ -50,22 +45,32 @@
     {
       "level": "warning",
       "area": "links",
-      "message": "Link check failed (HTTP 522): https://www.inm.gob.hn/Ley_de_Migraciones_y_extranjeria_Honduras[1].pdf"
+      "message": "Link check failed (HTTP 500): https://welcometoserbia.gov.rs/"
     },
     {
       "level": "warning",
       "area": "links",
-      "message": "Link check failed (HTTP 503): https://welcometoserbia.gov.rs/"
-    },
-    {
-      "level": "warning",
-      "area": "links",
-      "message": "Link check failed (HTTP 503): https://welcometoserbia.gov.rs/d-visa-purpose-of-stay-ownership-of-real-estate"
+      "message": "Link check failed (HTTP 500): https://welcometoserbia.gov.rs/d-visa-purpose-of-stay-ownership-of-real-estate"
     },
     {
       "level": "warning",
       "area": "links",
       "message": "Link check failed (HTTP 404): https://www.saime.gob.ve/extranjeria-2-2/"
+    },
+    {
+      "level": "warning",
+      "area": "links",
+      "message": "Link check failed (HTTP 503): https://mpb.rks-gov.net/f/45/Leje-qendrim-i-perkohshem-per-te-huajt"
+    },
+    {
+      "level": "warning",
+      "area": "links",
+      "message": "Link check failed (HTTP 503): https://mpb.rks-gov.net/"
+    },
+    {
+      "level": "warning",
+      "area": "advisories",
+      "message": "AU advisory feed: HTTP 403. The app falls back to cached/bundled levels; check whether the endpoint moved."
     }
   ],
   "notes": [
@@ -77,7 +82,7 @@
     {
       "level": "note",
       "area": "passports",
-      "message": "Passport dataset is 296 days old (dated 2026-02-17). Upstream has not refreshed; add overrides for any known rule changes."
+      "message": "Passport dataset is 297 days old (dated 2026-02-17). Upstream has not refreshed; add overrides for any known rule changes."
     },
     {
       "level": "note",
@@ -87,12 +92,12 @@
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.npra.gov.bh/en/. Usually a regional block; check it opens in a browser."
+      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.npra.gov.bh/en/services/visas-residence-permit/residence-permits-services/golden-residency/golden-residence-permit-employedretired-foreigner-residing-in-bahrain/. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.npra.gov.bh/en/services/visas-residence-permit/residence-permits-services/golden-residency/golden-residence-permit-employedretired-foreigner-residing-in-bahrain/. Usually a regional block; check it opens in a browser."
+      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.npra.gov.bh/en/. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
@@ -107,22 +112,22 @@
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: ECONNRESET): https://doj.gov.fm/justice/fsm_doi.html. Usually a regional block; check it opens in a browser."
-    },
-    {
-      "level": "note",
-      "area": "links",
       "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://evisacuba.cu/. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://ipc.gov.cz/en/. Usually a regional block; check it opens in a browser."
+      "message": "Could not connect from GitHub's servers (error: ECONNRESET): https://doj.gov.fm/justice/fsm_doi.html. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
       "area": "links",
       "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/. Usually a regional block; check it opens in a browser."
+    },
+    {
+      "level": "note",
+      "area": "links",
+      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://ipc.gov.cz/en/. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
@@ -137,22 +142,12 @@
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.mint.gov.gh/services/right-of-abode/. Usually a regional block; check it opens in a browser."
-    },
-    {
-      "level": "note",
-      "area": "links",
       "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.nyidanmark.dk/en-GB/You-want-to-apply/The-Faroe-Islands-and-Greenland/Work-in-Greenland. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://inm.gob.hn/. Usually a regional block; check it opens in a browser."
-    },
-    {
-      "level": "note",
-      "area": "links",
-      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://inm.gob.hn/extranjeria. Usually a regional block; check it opens in a browser."
+      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.moi.gov.jo. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
@@ -162,17 +157,17 @@
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: fetch failed): https://www.evisa.gov.kh. Usually a regional block; check it opens in a browser."
-    },
-    {
-      "level": "note",
-      "area": "links",
       "message": "Could not connect from GitHub's servers (error: fetch failed): https://en.mfa.ir. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.moi.gov.jo. Usually a regional block; check it opens in a browser."
+      "message": "Could not connect from GitHub's servers (error: fetch failed): https://www.evisa.gov.kh. Usually a regional block; check it opens in a browser."
+    },
+    {
+      "level": "note",
+      "area": "links",
+      "message": "Could not connect from GitHub's servers (error: The operation was aborted due to timeout): https://www.inm.gob.hn/Ley_de_Migraciones_y_extranjeria_Honduras[1].pdf. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
@@ -197,11 +192,6 @@
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: ECONNREFUSED): https://portal.moi.gov.qa/qatarvisas. Usually a regional block; check it opens in a browser."
-    },
-    {
-      "level": "note",
-      "area": "links",
       "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.senami.gov.mz/. Usually a regional block; check it opens in a browser."
     },
     {
@@ -217,7 +207,7 @@
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: The operation was aborted due to timeout): https://residency.mu/live/mauritius-premium-visa/. Usually a regional block; check it opens in a browser."
+      "message": "Could not connect from GitHub's servers (error: ECONNREFUSED): https://portal.moi.gov.qa/qatarvisas. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
@@ -227,22 +217,7 @@
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: The operation was aborted due to timeout): https://www.edbmauritius.org/. Usually a regional block; check it opens in a browser."
-    },
-    {
-      "level": "note",
-      "area": "links",
       "message": "Could not connect from GitHub's servers (error: ENOTFOUND): https://m.mfa.uz/en/consular/visa/. Usually a regional block; check it opens in a browser."
-    },
-    {
-      "level": "note",
-      "area": "links",
-      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.diplomatie.gouv.sn/. Usually a regional block; check it opens in a browser."
-    },
-    {
-      "level": "note",
-      "area": "links",
-      "message": "Could not connect from GitHub's servers (error: ENOTFOUND): https://www.samoaimmigration.gov.ws/. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
@@ -262,12 +237,12 @@
     {
       "level": "note",
       "area": "links",
-      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://e-ikamet.goc.gov.tr. Usually a regional block; check it opens in a browser."
+      "message": "Could not connect from GitHub's servers (error: ENOTFOUND): https://www.samoaimmigration.gov.ws/. Usually a regional block; check it opens in a browser."
     },
     {
       "level": "note",
-      "area": "advisories",
-      "message": "AU advisory feed could not be reached from GitHub's servers (error: ETIMEDOUT). Phones fetch it directly, so this is usually a block on GitHub's network."
+      "area": "links",
+      "message": "Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://e-ikamet.goc.gov.tr. Usually a regional block; check it opens in a browser."
     }
   ]
 }
