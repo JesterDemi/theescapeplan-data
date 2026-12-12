@@ -8,5 +8,18 @@
   "body": "Government of Canada: Level 3 to Level 2 (Exercise a high degree of caution). Latest update: Risk level section – Exercise a high degree of caution in Oman, avoid all travel to the border with Yemen; Safety and security section – updated information on tensions in the Middle East",
   "link": "https://travel.gc.ca/destinations/oman",
   "levelNow": 3
+ },
+ {
+  "id": "adv-bb-2026-12-12-US2",
+  "type": "advisory",
+  "code": "BB",
+  "date": "2026-12-12T01:51:52.219Z",
+  "title": "Travel advice raised for Barbados: now Level 2, Increased caution",
+  "body": "US State Department: Level 1 to Level 2 (Exercise Increased Caution). Exercise increased caution in Barbados due to risk of crime. Crime. Violent crime can occur in Barbados. U.S. citizens in Barbados have been victims of armed robbery, serious assault, burglary, and rape.",
+  "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html",
+  "overallFrom": 1,
+  "overallTo": 2,
+  "levelNow": 2,
+  "why": ""
  }
 ]

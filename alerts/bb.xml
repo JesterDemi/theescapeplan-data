@@ -6,5 +6,6 @@
 <description>Travel advisory changes and entry-rule updates for Barbados.</description>
 <language>en-us</language>
 <atom:link href="https://raw.githubusercontent.com/JesterDemi/theescapeplan-data/main/alerts/bb.xml" rel="self" type="application/rss+xml"/>
+<item><title>Travel advice raised: now Level 2 🟡 Increased caution (was Level 1 🟢)</title><dc:creator>🇧🇧 Barbados</dc:creator><link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html</link><guid isPermaLink="false">adv-bb-2026-12-12-US2</guid><pubDate>Sat, 12 Dec 2026 01:51:52 GMT</pubDate><category>Travel advice</category><description>US State Department: Level 1 to Level 2 (Exercise Increased Caution). Exercise increased caution in Barbados due to risk of crime. Crime. Violent crime can occur in Barbados. U.S. citizens in Barbados have been victims of armed robbery, serious assault, burglary, and rape. From The Escape Plan travel data. General information, not legal advice. Always check the official source before you travel.</description></item>
 </channel>
 </rss>
