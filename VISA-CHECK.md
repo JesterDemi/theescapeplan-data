@@ -1,54 +1,43 @@
 # Visa watch, 2026-12-12
 
-Pages checked today: 298 (1843 watched in total, each one weekly). Changed since their last check: 151. Compared by Claude: 20.
+Pages checked today: 272 (1843 watched in total, each one weekly). Changed since their last check: 124. Compared by Claude: 20.
 
 Claude key: working.
 
-131 changed page(s) will be compared first thing tomorrow (daily limit of 20 comparisons).
+104 changed page(s) will be compared first thing tomorrow (daily limit of 20 comparisons).
 
 ## Possible differences to review
 
 Nothing was changed. Open each page, confirm, then fix the file named in **Where** if the app is wrong.
 
-### CN: The page gives one end date of Dec 31, 2028 for all 49 countries other than Brunei, including Russia, not 2026 or 2027.
+### CH: The page says spouses living abroad can use simplified naturalisation, at a lower fee of 600 CHF, which the app does not reflect.
+- **Where:** sources/pathways/CH.json (ch-naturalization-simplified)
+- **App says:** The route is marked as in-country only (where: in_country), with the adult fee given as 900 CHF.
+- **Page says:** "For spouses of Swiss citizens residing abroad, simplified naturalisation costs 600 francs."
+- **Page:** https://www.ch.ch/en/foreign-nationals-in-switzerland/naturalisation/
+
+### CN: The page gives Dec 31, 2028 for all 49 countries other than Brunei, including Russia, not 2026 or 2027.
 - **Where:** sources/pathways/CN.json (cn-unilateral-visa-free)
-- **App says:** The trial runs through Dec 31, 2026 for most countries. Russia is valid until Dec 31, 2027, and Brunei has no end date.
+- **App says:** The waiver is valid until Dec 31, 2026 for most countries. Russia is Dec 31, 2027 and Brunei has no end date.
 - **Page says:** "Other 49 Countries remain in effect until December 31, 2028"
-- **Page:** https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/
+- **Page:** https://se.china-embassy.gov.cn/eng/lsyfw/202511/t20251110_11750037.htm
 
-### FR: The page gives the gross monthly SMIC as €1,897.35, not €1,867.02.
-- **Where:** sources/pathways/FR.json (fr-eu-long-term-resident)
-- **App says:** Income requirement is the gross monthly SMIC, given as 1867.02 EUR per month.
-- **Page says:** "Your income must reach at least the amount of Smic : titleContent ( €1,897.35  monthly gross)"
-- **Page:** https://www.service-public.gouv.fr/particuliers/vosdroits/F17359?lang=en
+### FR: The page gives a higher monthly resource threshold (891.8 EUR) than the app's 877.5 EUR.
+- **Where:** sources/pathways/FR.json (fr-student)
+- **App says:** Monthly income requirement is 877.5 EUR.
+- **Page says:** "You must be able to justify resources at least equal to   €891.8   per month."
+- **Page:** https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en
 
-### FR: The page gives a higher income threshold (1,897.35 EUR) than the app's 1,867.02 EUR.
-- **Where:** sources/pathways/FR.json (fr-family-reunification)
-- **App says:** Income for a family of 2 or 3: 1,867.02 EUR gross per month (SMIC average over the prior 12 months)
-- **Page says:** "2 or 3 persons: average monthly gross minimum growth wage (Smic), i.e. €1,897.35 , in the last 12 months preceding the application"
-- **Page:** https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en
+### FR: The page puts the VLS-TS validation fee at 100 EUR, not 150 EUR. Only the card renewal (100 tax + 50 stamp duty) comes to 150 EUR.
+- **Where:** sources/pathways/FR.json (fr-student)
+- **App says:** Visa validation or card renewal costs 150 EUR once.
+- **Page says:** "You have to pay €100 ."
+- **Page:** https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en
 
-### FR: The page gives 2,087.09 EUR, not the app's 2,053.72 EUR.
-- **Where:** sources/pathways/FR.json (fr-family-reunification)
-- **App says:** Income for a family of 4 or 5: 2,053.72 EUR
-- **Page says:** "4 or 5 people: on average €2,087.09 in the last 12 months preceding the application"
-- **Page:** https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en
+## Pages that no longer look right
 
-### FR: The page gives 2,276.82 EUR, not the app's 2,240.42 EUR.
-- **Where:** sources/pathways/FR.json (fr-family-reunification)
-- **App says:** Income for a family of 6 or more: 2,240.42 EUR
-- **Page says:** "6 or more people: on average €2,276.82 in the last 12 months preceding the application"
-- **Page:** https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en
+These links now show something else (moved page, error or login). Find the new official page and update the link.
 
-### NZ: The page gives the 80% processing time as 5.5 weeks, not 5 weeks.
-- **Where:** sources/pathways/NZ.json (nz-accredited-employer-work-visa)
-- **App says:** INZ says 80% within 5 weeks.
-- **Page says:** "80% within 5.5 weeks"
-- **Page:** https://www.immigration.govt.nz/visas/accredited-employer-work-visa/
-
-### RO: The page gives the 20-day and 60-day limits for the D/AM visa decision, not for the work permit decision.
-- **Where:** sources/pathways/RO.json (ro-d-employment)
-- **App says:** Work permit decisions take up to 20 days (up to 60 for exempt groups).
-- **Page says:** "The decision on a D/AM-type visa application is taken by the National Visa Center of the Romanian Ministry of Foreign Affairs, within 20 days"
-- **Page:** https://eviza.mae.ro/TypeOfVisa
-
+- KZ: https://www.gov.kz/memleket/entities/mfa?lang=en
+- SA: https://embassies.mofa.gov.sa/sites/canada/EN/Services/ConsulateSection/Visa/Pages/Employment.aspx
+- SN: https://www.diplomatie.gouv.sn/

@@ -794,5 +794,56 @@
   "app": "Work permit decisions take up to 20 days (up to 60 for exempt groups).",
   "page": "The decision on a D/AM-type visa application is taken by the National Visa Center of the Romanian Ministry of Foreign Affairs, within 20 days",
   "url": "https://eviza.mae.ro/TypeOfVisa"
+ },
+ {
+  "id": "diff-2958461bcd38cdde",
+  "kind": "difference",
+  "date": "2026-12-12",
+  "country": "CH",
+  "why": "The page says spouses living abroad can use simplified naturalisation, at a lower fee of 600 CHF, which the app does not reflect.",
+  "where": "sources/pathways/CH.json (ch-naturalization-simplified)",
+  "app": "The route is marked as in-country only (where: in_country), with the adult fee given as 900 CHF.",
+  "page": "For spouses of Swiss citizens residing abroad, simplified naturalisation costs 600 francs.",
+  "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/naturalisation/"
+ },
+ {
+  "id": "diff-f5bca93bbc9fc74d",
+  "kind": "difference",
+  "date": "2026-12-12",
+  "country": "CN",
+  "why": "The page gives Dec 31, 2028 for all 49 countries other than Brunei, including Russia, not 2026 or 2027.",
+  "where": "sources/pathways/CN.json (cn-unilateral-visa-free)",
+  "app": "The waiver is valid until Dec 31, 2026 for most countries. Russia is Dec 31, 2027 and Brunei has no end date.",
+  "page": "Other 49 Countries remain in effect until December 31, 2028",
+  "url": "https://se.china-embassy.gov.cn/eng/lsyfw/202511/t20251110_11750037.htm"
+ },
+ {
+  "id": "diff-cc59edbcd02ddfed",
+  "kind": "difference",
+  "date": "2026-12-12",
+  "country": "FR",
+  "why": "The page gives a higher monthly resource threshold (891.8 EUR) than the app's 877.5 EUR.",
+  "where": "sources/pathways/FR.json (fr-student)",
+  "app": "Monthly income requirement is 877.5 EUR.",
+  "page": "You must be able to justify resources at least equal to   €891.8   per month.",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en"
+ },
+ {
+  "id": "diff-682b176727d6068b",
+  "kind": "difference",
+  "date": "2026-12-12",
+  "country": "FR",
+  "why": "The page puts the VLS-TS validation fee at 100 EUR, not 150 EUR. Only the card renewal (100 tax + 50 stamp duty) comes to 150 EUR.",
+  "where": "sources/pathways/FR.json (fr-student)",
+  "app": "Visa validation or card renewal costs 150 EUR once.",
+  "page": "You have to pay €100 .",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en"
+ },
+ {
+  "id": "moved-0cd63d0d1044cf8a-2026-12",
+  "kind": "moved",
+  "date": "2026-12-12",
+  "country": "KZ",
+  "url": "https://www.gov.kz/memleket/entities/mfa?lang=en"
  }
 ]
