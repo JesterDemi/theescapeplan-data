@@ -845,5 +845,23 @@
   "date": "2026-12-12",
   "country": "KZ",
   "url": "https://www.gov.kz/memleket/entities/mfa?lang=en"
+ },
+ {
+  "id": "diff-487674b3d4fe5f5e",
+  "kind": "difference",
+  "date": "2026-12-13",
+  "country": "CN",
+  "why": "The page headline gives an end date of 31 Dec 2028 for the visa-free policy, not 31 Dec 2026.",
+  "where": "sources/visas.json (CN)",
+  "app": "The visa-free policy (up to 30 days) runs to 31 Dec 2026.",
+  "page": "China Extends Visa-Free Policy for 49 Countries to December 31, 2028",
+  "url": "https://en.nia.gov.cn"
+ },
+ {
+  "id": "moved-d409977ba137e164-2026-12",
+  "kind": "moved",
+  "date": "2026-12-13",
+  "country": "YE",
+  "url": "https://www.mofa-ye.org/"
  }
 ]
