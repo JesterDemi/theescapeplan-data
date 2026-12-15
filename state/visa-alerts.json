@@ -1,10 +1,5 @@
 [
  {
-  "id": "hello-1",
-  "kind": "hello",
-  "date": "2026-11-14"
- },
- {
   "id": "moved-84f16315b9dfb13b-2026-11",
   "kind": "moved",
   "date": "2026-11-21",
@@ -863,5 +858,144 @@
   "date": "2026-12-13",
   "country": "YE",
   "url": "https://www.mofa-ye.org/"
+ },
+ {
+  "id": "diff-d939d9aa0eb5cb60",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "FR",
+  "why": "The page gives a higher annual resource requirement (18,023.34 EUR) than the app's 17,735.19 EUR.",
+  "where": "sources/pathways/FR.json (fr-visitor-long-stay)",
+  "app": "Income requirement is 17,735.19 EUR per year (about 1,477.93 EUR net per month) for a single person.",
+  "page": "The minimum amount of resources required for a single person is €18,023.34 annual net.",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302?lang=en"
+ },
+ {
+  "id": "moved-fe746a8357ff6a01-2026-12",
+  "kind": "moved",
+  "date": "2026-12-15",
+  "country": "GE",
+  "url": "https://sda.gov.ge/?lang=en"
+ },
+ {
+  "id": "pass-AE-GH-E-2026-12-15",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "GH",
+  "why": "AE passport to Ghana: the weekly data changed from visa on arrival to e-visa. The app says visa on arrival",
+  "where": "Passport data for AE passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa on arrival (30 days)",
+  "page": "e-visa (30 days), \"30 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Emirati_citizens"
+ },
+ {
+  "id": "pass-AF-GH-E-2026-12-15",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "GH",
+  "why": "AF passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for AF passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Afghan_citizens"
+ },
+ {
+  "id": "pass-AM-GH-E-2026-12-15",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "GH",
+  "why": "AM passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for AM passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Armenian_citizens"
+ },
+ {
+  "id": "pass-AZ-GH-E-2026-12-15",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "GH",
+  "why": "AZ passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for AZ passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Azerbaijani_citizens"
+ },
+ {
+  "id": "pass-BD-GH-E-2026-12-15",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "GH",
+  "why": "BD passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for BD passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bangladeshi_citizens"
+ },
+ {
+  "id": "pass-BH-GH-E-2026-12-15",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "GH",
+  "why": "BH passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for BH passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bahraini_citizens"
+ },
+ {
+  "id": "pass-BN-GH-E-2026-12-15",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "GH",
+  "why": "BN passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for BN passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bruneian_citizens"
+ },
+ {
+  "id": "pass-BO-GH-E-2026-12-15",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "GH",
+  "why": "BO passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for BO passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bolivian_citizens"
+ },
+ {
+  "id": "pass-BT-GH-E-2026-12-15",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "GH",
+  "why": "BT passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for BT passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bhutanese_citizens"
+ },
+ {
+  "id": "pass-BZ-GH-E-2026-12-15",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "GH",
+  "why": "BZ passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for BZ passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Belizean_citizens"
+ },
+ {
+  "id": "pass-more-2026-12-15",
+  "kind": "difference",
+  "date": "2026-12-15",
+  "country": "",
+  "why": "34 more new passport disagreements today",
+  "where": "PASSPORT-CHECK.md in the data repo",
+  "app": "-",
+  "page": "-",
+  "url": "https://github.com/JesterDemi/theescapeplan-data/blob/main/PASSPORT-CHECK.md"
  }
 ]
