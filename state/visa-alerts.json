@@ -997,5 +997,16 @@
   "app": "-",
   "page": "-",
   "url": "https://github.com/JesterDemi/theescapeplan-data/blob/main/PASSPORT-CHECK.md"
+ },
+ {
+  "id": "diff-e0a9a2731c0919ea",
+  "kind": "difference",
+  "date": "2026-12-16",
+  "country": "NZ",
+  "why": "The page gives 4 weeks for 80% of applications, not 2.5 weeks.",
+  "where": "sources/pathways/NZ.json (nz-working-holiday-usa)",
+  "app": "INZ says 80% decided within 2.5 weeks.",
+  "page": "Processing time 80% within 4 weeks",
+  "url": "https://www.immigration.govt.nz/visas/usa-working-holiday-visa/"
  }
 ]
