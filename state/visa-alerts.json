@@ -1015,5 +1015,16 @@
   "date": "2026-12-16",
   "country": "CW",
   "url": "https://www.gobiernu.cw"
+ },
+ {
+  "id": "diff-5a4aca6012952d3a",
+  "kind": "difference",
+  "date": "2026-12-18",
+  "country": "DO",
+  "why": "The page limits this facility to officials, invited personalities and event groups, and the request goes to the Dirección de Asuntos Consulares, not a consulate.",
+  "where": "sources/pathways/DO.json (do-entry-facility)",
+  "app": "An exceptional permission for anyone who needs a visa but can't get one in time; ask the nearest Dominican consulate.",
+  "page": "Se otorgan en casos excepcionales para visitas de funcionarios civiles, diplomáticos, militares o de Gobierno a nivel internacional",
+  "url": "https://servicios360.mirex.gob.do/visas/"
  }
 ]
