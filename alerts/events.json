@@ -21,5 +21,18 @@
   "overallTo": 2,
   "levelNow": 2,
   "why": ""
+ },
+ {
+  "id": "adv-tt-2026-12-18-US2",
+  "type": "advisory",
+  "code": "TT",
+  "date": "2026-12-18T15:16:48.295Z",
+  "title": "Travel advice lowered for Trinidad and Tobago: now Level 2, Increased caution",
+  "body": "US State Department: Level 3 to Level 2 (Exercise Increased Caution). Exercise increased caution in Trinidad and Tobago due to crime and terrorism. Some areas have increased risk. Read the entire Travel Advisory.",
+  "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html",
+  "overallFrom": 3,
+  "overallTo": 2,
+  "levelNow": 2,
+  "why": ""
  }
 ]
