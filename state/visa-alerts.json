@@ -1026,5 +1026,56 @@
   "app": "An exceptional permission for anyone who needs a visa but can't get one in time; ask the nearest Dominican consulate.",
   "page": "Se otorgan en casos excepcionales para visitas de funcionarios civiles, diplomáticos, militares o de Gobierno a nivel internacional",
   "url": "https://servicios360.mirex.gob.do/visas/"
+ },
+ {
+  "id": "diff-44446343bfe427e5",
+  "kind": "difference",
+  "date": "2026-12-19",
+  "country": "NO",
+  "why": "The Bible school requirement is NOK 154,880, which is lower than the app's general amount, not higher.",
+  "where": "sources/pathways/NO.json (no-study-permit)",
+  "app": "Savings note says the amount is higher for folk high school and Bible school than NOK 170,368 per year.",
+  "page": "You must have enough money to live on, i.e. at least NOK 154 880 per year",
+  "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+ },
+ {
+  "id": "diff-61de3e4a2246dc83",
+  "kind": "difference",
+  "date": "2026-12-19",
+  "country": "NO",
+  "why": "The folk high school requirement is NOK 130,745, which is lower than the app's general amount, not higher.",
+  "where": "sources/pathways/NO.json (no-study-permit)",
+  "app": "Savings note says the amount is higher for folk high school and Bible school than NOK 170,368 per year.",
+  "page": "NOK 130 745 for the 2026/2027 school year",
+  "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+ },
+ {
+  "id": "diff-b783ce0f2875863f",
+  "kind": "difference",
+  "date": "2026-12-19",
+  "country": "NO",
+  "why": "For university and vocational study permits, the page says family can usually apply to join the student.",
+  "where": "sources/pathways/NO.json (no-study-permit)",
+  "app": "rights.family is false, so family cannot come with the student.",
+  "page": "Your spouse or cohabitant and children can usually apply to come and live with you in Norway",
+  "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+ },
+ {
+  "id": "diff-64354de2e1a79161",
+  "kind": "difference",
+  "date": "2026-12-19",
+  "country": "NO",
+  "why": "The page says Nordic citizens only need to register their move, not obtain a temporary residence permit.",
+  "where": "sources/pathways/NO.json (no-nordic-move)",
+  "app": "Route is classified as kind \"temporary_residence\", which implies a residence permit.",
+  "page": "all you need to do to live in Norway, is to report a move to the National Registry",
+  "url": "https://www.udi.no/en/want-to-apply/residence-under-the-eueeu-regulations/nordic-nationals-who-are-going-to-live-in-norway/"
+ },
+ {
+  "id": "moved-5607d8c410c5950e-2026-12",
+  "kind": "moved",
+  "date": "2026-12-19",
+  "country": "PE",
+  "url": "https://www.gob.pe/migraciones"
  }
 ]
