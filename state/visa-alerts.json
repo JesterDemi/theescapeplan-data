@@ -1077,5 +1077,16 @@
   "date": "2026-12-19",
   "country": "PE",
   "url": "https://www.gob.pe/migraciones"
+ },
+ {
+  "id": "diff-8e8963a0b346495d",
+  "kind": "difference",
+  "date": "2026-12-20",
+  "country": "GL",
+  "why": "The page announces a new fee for Greenland residence permit applications from 2027, so a 0 DKK fee will no longer hold.",
+  "where": "sources/pathways/GL.json (gl-work-permit)",
+  "app": "Application fee is 0 DKK, paid once.",
+  "page": "New fee requirement concerning applications for residence permits in Greenland from 1 January 2027",
+  "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/The-Faroe-Islands-and-Greenland/Work-in-Greenland"
  }
 ]
