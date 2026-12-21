@@ -1088,5 +1088,133 @@
   "app": "Application fee is 0 DKK, paid once.",
   "page": "New fee requirement concerning applications for residence permits in Greenland from 1 January 2027",
   "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/The-Faroe-Islands-and-Greenland/Work-in-Greenland"
+ },
+ {
+  "id": "moved-926399d45e4cc653-2026-12",
+  "kind": "moved",
+  "date": "2026-12-21",
+  "country": "DZ",
+  "url": "https://www.mfa.gov.dz"
+ },
+ {
+  "id": "pass-AD-GH-E-2026-12-21",
+  "kind": "difference",
+  "date": "2026-12-21",
+  "country": "GH",
+  "why": "AD passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for AD passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa (90 days), \"90 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Andorran_citizens"
+ },
+ {
+  "id": "pass-AG-GH-T-2026-12-21",
+  "kind": "difference",
+  "date": "2026-12-21",
+  "country": "GH",
+  "why": "AG passport to Ghana: the weekly data changed from visa required to online travel authorization (ETA). The app says visa required",
+  "where": "Passport data for AG passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "online travel authorization (ETA)",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Antigua_and_Barbuda_citizens"
+ },
+ {
+  "id": "pass-AO-GH-T-2026-12-21",
+  "kind": "difference",
+  "date": "2026-12-21",
+  "country": "GH",
+  "why": "AO passport to Ghana: the weekly data changed from visa on arrival to online travel authorization (ETA). The app says visa on arrival",
+  "where": "Passport data for AO passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa on arrival (30 days)",
+  "page": "online travel authorization (ETA) (30 days), \"30 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Angolan_citizens"
+ },
+ {
+  "id": "pass-AR-GH-E-2026-12-21",
+  "kind": "difference",
+  "date": "2026-12-21",
+  "country": "GH",
+  "why": "AR passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for AR passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Argentine_citizens"
+ },
+ {
+  "id": "pass-AT-GH-E-2026-12-21",
+  "kind": "difference",
+  "date": "2026-12-21",
+  "country": "GH",
+  "why": "AT passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for AT passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa (90 days), \"90 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Austrian_citizens"
+ },
+ {
+  "id": "pass-BA-GH-E-2026-12-21",
+  "kind": "difference",
+  "date": "2026-12-21",
+  "country": "GH",
+  "why": "BA passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for BA passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bosnia_and_Herzegovina_citizens"
+ },
+ {
+  "id": "pass-BB-GH-T-2026-12-21",
+  "kind": "difference",
+  "date": "2026-12-21",
+  "country": "GH",
+  "why": "BB passport to Ghana: the weekly data changed from visa-free to online travel authorization (ETA). The app says visa-free",
+  "where": "Passport data for BB passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa-free (60 days)",
+  "page": "online travel authorization (ETA) (90 days), \"90 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Barbadian_citizens"
+ },
+ {
+  "id": "pass-BE-GH-E-2026-12-21",
+  "kind": "difference",
+  "date": "2026-12-21",
+  "country": "GH",
+  "why": "BE passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for BE passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa (90 days), \"90 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Belgian_citizens"
+ },
+ {
+  "id": "pass-BG-GH-E-2026-12-21",
+  "kind": "difference",
+  "date": "2026-12-21",
+  "country": "GH",
+  "why": "BG passport to Ghana: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for BG passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa (90 days), \"90 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bulgarian_citizens"
+ },
+ {
+  "id": "pass-BS-GH-T-2026-12-21",
+  "kind": "difference",
+  "date": "2026-12-21",
+  "country": "GH",
+  "why": "BS passport to Ghana: the weekly data changed from visa-free to online travel authorization (ETA). The app says visa-free",
+  "where": "Passport data for BS passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa-free (90 days)",
+  "page": "online travel authorization (ETA) (90 days), \"90 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bahamian_citizens"
+ },
+ {
+  "id": "pass-more-2026-12-21",
+  "kind": "difference",
+  "date": "2026-12-21",
+  "country": "",
+  "why": "97 more new passport disagreements today",
+  "where": "PASSPORT-CHECK.md in the data repo",
+  "app": "-",
+  "page": "-",
+  "url": "https://github.com/JesterDemi/theescapeplan-data/blob/main/PASSPORT-CHECK.md"
  }
 ]
