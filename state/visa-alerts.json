@@ -1,19 +1,5 @@
 [
  {
-  "id": "moved-84f16315b9dfb13b-2026-11",
-  "kind": "moved",
-  "date": "2026-11-21",
-  "country": "TW",
-  "url": "https://www.immigration.gov.tw/5475/"
- },
- {
-  "id": "moved-af786a57534abc52-2026-11",
-  "kind": "moved",
-  "date": "2026-11-21",
-  "country": "LU",
-  "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers.html"
- },
- {
   "id": "diff-453109710886a3ad",
   "kind": "difference",
   "date": "2026-11-22",
@@ -1216,5 +1202,16 @@
   "app": "-",
   "page": "-",
   "url": "https://github.com/JesterDemi/theescapeplan-data/blob/main/PASSPORT-CHECK.md"
+ },
+ {
+  "id": "diff-aa62ccac9129dca0",
+  "kind": "difference",
+  "date": "2026-12-22",
+  "country": "EE",
+  "why": "The page requires income evidence for the 3 months before applying, not 6.",
+  "where": "sources/visas.json (EE)",
+  "app": "Digital nomad visa needs gross income of at least 3,960 EUR a month over the 6 months before applying.",
+  "page": "evidence of the applicant’s income for the three months immediately preceding the submission of the application",
+  "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa"
  }
 ]
