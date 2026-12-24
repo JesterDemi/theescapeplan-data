@@ -1,42 +1,35 @@
-# Visa watch, 2026-12-23
+# Visa watch, 2026-12-24
 
-Pages checked today: 262 (1843 watched in total, each one weekly). Changed since their last check: 121. Compared by Claude: 20.
+Pages checked today: 273 (1843 watched in total, each one weekly). Changed since their last check: 129. Compared by Claude: 20.
 
 Claude key: working.
 
-101 changed page(s) will be compared first thing tomorrow (daily limit of 20 comparisons).
+109 changed page(s) will be compared first thing tomorrow (daily limit of 20 comparisons).
 
 ## Possible differences to review
 
 Nothing was changed. Open each page, confirm, then fix the file named in **Where** if the app is wrong.
 
-### KZ: The page gives China the 14-day visa-free limit, not the 30-day limit the app implies.
-- **Where:** sources/pathways/KZ.json (kz-visa-free)
-- **App says:** Lists China among the countries with visa-free stays of up to 30 days. Only India, Iran, Hong Kong and Macao get 14 days.
-- **Page says:** "citizens of India, Iran and China will be able to enter and stay in Kazakhstan without visa for up to 14 calendar days"
-- **Page:** https://www.gov.kz/memleket/entities/mfa-london/press/article/details/7002?directionId=5279&lang=en
+### NZ: The page gives a processing time of 7 months for 80% of applications, not 11 months.
+- **Where:** sources/pathways/NZ.json (nz-parent-retirement-resident-visa)
+- **App says:** Processing: approval in principle for 80% within 11 months
+- **Page says:** "Approval in principle 80% within 7 months"
+- **Page:** https://www.immigration.govt.nz/visas/parent-retirement-resident-visa/
 
-### MD: The page asks for proof of qualification and at least 6 years of experience, whereas the app presents study and experience as alternatives.
-- **Where:** sources/pathways/MD.json (md-right-to-stay)
-- **App says:** Independent professionals: contract up to 12 months and proof of study or 6 years of experience.
-- **Page says:** "The document attesting education or qualification and confirming professional experience in the field of at least 6 years"
-- **Page:** https://igm.gov.md/en/services/temporary-stay
+### FR: The page gives a gross monthly SMIC of 1,897.35 EUR, not the 1,867.02 EUR the app states.
+- **Where:** sources/pathways/FR.json (fr-eu-long-term-resident)
+- **App says:** Income requirement is the gross monthly SMIC, given as 1867.02 EUR per month.
+- **Page says:** "Your income must reach at least the amount of Smic : titleContent ( €1,897.35  monthly gross)."
+- **Page:** https://www.service-public.gouv.fr/particuliers/vosdroits/F17359?lang=en
 
-### EE: The page requires income evidence for the six months before applying, not three.
-- **Where:** sources/pathways/EE.json (ee-digital-nomad-visa)
-- **App says:** Income proof must cover the 3 months before you apply.
-- **Page says:** "An applicant must provide evidence of their income during the six months preceding the application."
-- **Page:** https://www.e-resident.gov.ee/blog/posts/faqs-about-estonias-digital-nomad-visa/
-
-### EE: The e-Residency page states 3,960 per month, not about 4,500, so there is no conflict between the two sources.
-- **Where:** sources/pathways/EE.json (ee-digital-nomad-visa)
-- **App says:** The income note says the e-Residency site gives about 4,500 EUR per month, which conflicts with the 3,960 EUR figure.
-- **Page says:** "Currently, the monthly income threshold is €3,960."
-- **Page:** https://www.e-resident.gov.ee/blog/posts/faqs-about-estonias-digital-nomad-visa/
+### FR: The page gives a higher amount for 2 or 3 persons (1,897.35 vs 1,867.02), and also higher amounts for the other family sizes (2,087.09 and 2,276.82).
+- **Where:** sources/pathways/FR.json (fr-family-reunification)
+- **App says:** Income: 1,867.02 EUR per month gross SMIC for a family of 2 or 3; 2,053.72 EUR for 4 or 5; 2,240.42 EUR for 6 or more.
+- **Page says:** "2 or 3 persons: average monthly gross minimum growth wage (Smic), i.e. €1,897.35 , in the last 12 months preceding the application"
+- **Page:** https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en
 
 ## Pages that no longer look right
 
 These links now show something else (moved page, error or login). Find the new official page and update the link.
 
-- HU: https://oif.gov.hu
-- TW: https://www.immigration.gov.tw/5475/
+- AD: https://www.govern.ad/

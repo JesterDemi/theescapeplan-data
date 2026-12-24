@@ -1,51 +1,5 @@
 [
  {
-  "id": "moved-4db5282a6dc069c7-2026-11",
-  "kind": "moved",
-  "date": "2026-11-23",
-  "country": "ES",
-  "url": "https://www.exteriores.gob.es"
- },
- {
-  "id": "moved-0cd63d0d1044cf8a-2026-11",
-  "kind": "moved",
-  "date": "2026-11-23",
-  "country": "KZ",
-  "url": "https://www.gov.kz/memleket/entities/mfa?lang=en"
- },
- {
-  "id": "moved-690344846f07c34e-2026-11",
-  "kind": "moved",
-  "date": "2026-11-23",
-  "country": "LV",
-  "url": "https://www.pmlp.gov.lv/en"
- },
- {
-  "id": "moved-7ce9c981e3239f18-2026-11",
-  "kind": "moved",
-  "date": "2026-11-23",
-  "country": "SA",
-  "url": "https://embassies.mofa.gov.sa/sites/canada/EN/Services/ConsulateSection/Visa/Pages/Employment.aspx"
- },
- {
-  "id": "moved-45af5206e22c39d1-2026-11",
-  "kind": "moved",
-  "date": "2026-11-23",
-  "country": "SN",
-  "url": "https://www.diplomatie.gouv.sn/"
- },
- {
-  "id": "pass-IR-CV-E-2026-11-23",
-  "kind": "difference",
-  "date": "2026-11-23",
-  "country": "CV",
-  "why": "IR passport to Cape Verde: the weekly data changed from visa required to e-visa. The app says visa on arrival",
-  "where": "Passport data for IR passports (add an override in sources/overrides.json if the app is wrong)",
-  "app": "visa on arrival",
-  "page": "e-visa (90 days), \"90 days\"",
-  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Iranian_citizens"
- },
- {
   "id": "moved-d409977ba137e164-2026-11",
   "kind": "moved",
   "date": "2026-11-24",
@@ -1181,5 +1135,34 @@
   "app": "The income note says the e-Residency site gives about 4,500 EUR per month, which conflicts with the 3,960 EUR figure.",
   "page": "Currently, the monthly income threshold is €3,960.",
   "url": "https://www.e-resident.gov.ee/blog/posts/faqs-about-estonias-digital-nomad-visa/"
+ },
+ {
+  "id": "diff-39a5bd35a3ca81f6",
+  "kind": "difference",
+  "date": "2026-12-24",
+  "country": "NZ",
+  "why": "The page gives a processing time of 7 months for 80% of applications, not 11 months.",
+  "where": "sources/pathways/NZ.json (nz-parent-retirement-resident-visa)",
+  "app": "Processing: approval in principle for 80% within 11 months",
+  "page": "Approval in principle 80% within 7 months",
+  "url": "https://www.immigration.govt.nz/visas/parent-retirement-resident-visa/"
+ },
+ {
+  "id": "diff-7ba4f33a1dc9a328",
+  "kind": "difference",
+  "date": "2026-12-24",
+  "country": "FR",
+  "why": "The page gives a gross monthly SMIC of 1,897.35 EUR, not the 1,867.02 EUR the app states.",
+  "where": "sources/pathways/FR.json (fr-eu-long-term-resident)",
+  "app": "Income requirement is the gross monthly SMIC, given as 1867.02 EUR per month.",
+  "page": "Your income must reach at least the amount of Smic : titleContent ( €1,897.35  monthly gross).",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17359?lang=en"
+ },
+ {
+  "id": "moved-d0c479975638ff6b-2026-12",
+  "kind": "moved",
+  "date": "2026-12-24",
+  "country": "AD",
+  "url": "https://www.govern.ad/"
  }
 ]
