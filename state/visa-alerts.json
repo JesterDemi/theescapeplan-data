@@ -1,12 +1,5 @@
 [
  {
-  "id": "moved-d409977ba137e164-2026-11",
-  "kind": "moved",
-  "date": "2026-11-24",
-  "country": "YE",
-  "url": "https://www.mofa-ye.org/"
- },
- {
   "id": "diff-ea78dffc4a9f3e36",
   "kind": "difference",
   "date": "2026-11-25",
@@ -1164,5 +1157,38 @@
   "date": "2026-12-24",
   "country": "AD",
   "url": "https://www.govern.ad/"
+ },
+ {
+  "id": "diff-2c8cb027b0a8d56f",
+  "kind": "difference",
+  "date": "2026-12-25",
+  "country": "GL",
+  "why": "The page announces a new fee requirement for Greenland residence permit applications from 1 January 2027, which conflicts with a fee of 0.",
+  "where": "sources/pathways/GL.json (gl-fast-track)",
+  "app": "Application fee is 0 DKK, paid once.",
+  "page": "New fee requirement concerning applications for residence permits in Greenland from 1 January 2027",
+  "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/The-Faroe-Islands-and-Greenland/Fast-track-Greenland"
+ },
+ {
+  "id": "diff-13a6655dbdc792ed",
+  "kind": "difference",
+  "date": "2026-12-25",
+  "country": "RO",
+  "why": "The page gives the 20-day and 60-day limits for the D/AM visa decision, not for the work permit decision.",
+  "where": "sources/pathways/RO.json (ro-d-employment)",
+  "app": "Work permit decisions take up to 20 days (up to 60 for exempt groups).",
+  "page": "National Visa Center of the Romanian Ministry of Foreign Affairs, within 20 days from the date when the visa application is lodged",
+  "url": "https://eviza.mae.ro/TypeOfVisa"
+ },
+ {
+  "id": "diff-ef178a0f39f1e862",
+  "kind": "difference",
+  "date": "2026-12-25",
+  "country": "CA",
+  "why": "The page says the 2027 season is already open, while the app says the pools are closed and will reopen later.",
+  "where": "sources/pathways/CA.json (ca-iec)",
+  "app": "The 2026 pools are closed and 2027 pools should reopen later.",
+  "page": "The 2027 IEC season is now open",
+  "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html"
  }
 ]
