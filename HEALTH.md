@@ -1,66 +1,68 @@
 # Data health
 
-Checked 2026-12-24 13:58 UTC. Feed generated 2026-12-24 13:56 UTC.
+Checked 2026-12-25 13:56 UTC. Feed generated 2026-12-25 13:50 UTC.
 
 - Passport dataset: 199 passports, dated 2026-12-23
-- Overrides: 7, notices: 7 hand-written + 46 automatic, visa guides: 205
-- Automatic entry-rule watch (UK gov change log): 202/202 countries read, 46 recent entry-rule changes
-- Advisory feeds: US ok, UK ok, CA ok, AU HTTP 403
+- Overrides: 7, notices: 7 hand-written + 44 automatic, visa guides: 205
+- Automatic entry-rule watch (UK gov change log): 202/202 countries read, 44 recent entry-rule changes
+- Advisory feeds: US ok, UK ok, CA ok, AU error: The operation was aborted due to timeout
 - Cost of living data: worldBank ok, eurostat ok, oecd down (kept last copy)
 - Links checked: 497
 
 ## Needs attention
 
-- **overrides**: Override cn-2026-gb-ca ends 2026-12-31 (7 days). Check whether the policy is being extended.
+- **overrides**: Override cn-2026-gb-ca ends 2026-12-31 (6 days). Check whether the policy is being extended.
 - **notices**: Notice us-2026-ebola-attestation expired on 2026-12-18. It is hidden in the app; remove it when convenient.
 - **meta**: Schengen/ETIAS note last checked 2026-10-26. ETIAS start date may have been announced.
 - **links**: Link check failed (HTTP 500): https://evisa.bj
 - **links**: Link check failed (HTTP 400): https://www.auswaertiges-amt.de/en/visa-service
-- **links**: Link check failed (HTTP 404): https://oif.gov.hu/factsheets/white-card-residency-for-digital-nomads
 - **links**: Link check failed (HTTP 404): https://oif.gov.hu/factsheets/residence-permit-for-guest-investor
+- **links**: Link check failed (HTTP 404): https://oif.gov.hu/factsheets/white-card-residency-for-digital-nomads
 - **links**: Link check failed (HTTP 522): https://www.inm.gob.hn/Ley_de_Migraciones_y_extranjeria_Honduras[1].pdf
 - **links**: Link check failed (HTTP 404): https://www.ics.gov.sc/permits/residence-permit
 - **links**: Link check failed (HTTP 404): https://ics.gov.sc/permits/gainful-occupation-permit
 - **links**: Link check failed (HTTP 404): https://www.saime.gob.ve/extranjeria-2-2/
-- **advisories**: AU advisory feed: HTTP 403. The app falls back to cached/bundled levels; check whether the endpoint moved.
 
 ## Notes
 
 - **costs**: Cost data source oecd could not be read today. The last good copy is still in the feed.
 - **links**: Could not connect from GitHub's servers (error: ECONNREFUSED): https://nomad.gov.ag/ui/ndrVisa.php. Usually a regional block; check it opens in a browser.
-- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.npra.gov.bh/en/services/visas-residence-permit/residence-permits-services/golden-residency/golden-residence-permit-employedretired-foreigner-residing-in-bahrain/. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.npra.gov.bh/en/. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.npra.gov.bh/en/services/visas-residence-permit/residence-permits-services/golden-residency/golden-residence-permit-employedretired-foreigner-residing-in-bahrain/. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.migracion.gob.bo. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.doi.gov.bt/?p=648. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: ECONNRESET): https://doj.gov.fm/justice/fsm_doi.html. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://evisacuba.cu/. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://ipc.gov.cz/en/. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/. Usually a regional block; check it opens in a browser.
-- **links**: Could not connect from GitHub's servers (error: EAI_AGAIN): https://www.mfa.gov.dz. Usually a regional block; check it opens in a browser.
-- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista-trabajo-remoto-visa-nomada. Usually a regional block; check it opens in a browser.
-- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://gid.gov.gm/. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.moi.gov.jo. Usually a regional block; check it opens in a browser.
-- **links**: Could not connect from GitHub's servers (error: fetch failed): https://evisa.mfa.ir/en/. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: fetch failed): https://en.mfa.ir. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: fetch failed): https://evisa.mfa.ir/en/. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: fetch failed): https://www.evisa.gov.kh. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: ETIMEDOUT): https://passport.govmu.org. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://digitalnomads.gov.me/article/legal-status-for-nomads. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: ENOTFOUND): http://naurugov.nr/about-nauru/visiting-nauru/visa-requirements.aspx. Usually a regional block; check it opens in a browser.
-- **links**: Could not connect from GitHub's servers (error: ETIMEDOUT): https://www.gov.pl/web/udsc-en. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://ambamad-paris.diplomatie.gov.mg/index.php/visa/visas-d-entree-et-de-sejour-a-madagascar. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.diplomatie.gov.mg/index.php/services-publics/155-visa-transformables-vt. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: ETIMEDOUT): https://www.gov.pl/web/diplomacy/visas. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: ECONNRESET): https://immigration.gov.ph/visas/. Usually a regional block; check it opens in a browser.
-- **links**: Could not connect from GitHub's servers (error: ECONNRESET): https://welcometoserbia.gov.rs/. Usually a regional block; check it opens in a browser.
-- **links**: Could not connect from GitHub's servers (error: ECONNRESET): https://welcometoserbia.gov.rs/d-visa-purpose-of-stay-ownership-of-real-estate. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: ETIMEDOUT): https://www.gov.pl/web/udsc-en. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.senami.gov.mz/. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://mha.gov.na/visa-and-permits-processing-time. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://eservices.mhaiss.gov.na/. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: ECONNREFUSED): https://portal.moi.gov.qa/qatarvisas. Usually a regional block; check it opens in a browser.
-- **links**: Could not connect from GitHub's servers (error: ENOTFOUND): https://www.gov.tv. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://aima.gov.pt. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://vistos.mne.gov.pt/en/national-visas/general-information. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://embassies.mofa.gov.sa/sites/canada/EN/Services/ConsulateSection/Visa/Pages/Employment.aspx. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: ENOTFOUND): https://www.gov.tv. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: ENOTFOUND): https://m.mfa.uz/en/consular/visa/. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: ENOTFOUND): https://www.samoaimmigration.gov.ws/. Usually a regional block; check it opens in a browser.
-- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.gov.sz/index.php/services-sp-22242747/visa. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://gov.sz/index.php/visit-eswatini/81-home-affairs/home-affairs/307-immigration. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.gov.sz/index.php/services-sp-22242747/visa. Usually a regional block; check it opens in a browser.
 - **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://e-ikamet.goc.gov.tr. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.dha.gov.za/index.php/immigration-services. Usually a regional block; check it opens in a browser.
+- **links**: Could not connect from GitHub's servers (error: UND_ERR_CONNECT_TIMEOUT): https://www.dha.gov.za/index.php/immigration-services/types-of-visas. Usually a regional block; check it opens in a browser.
+- **advisories**: AU advisory feed could not be reached from GitHub's servers (error: The operation was aborted due to timeout). Phones fetch it directly, so this is usually a block on GitHub's network.
 
 ## Automatic entry-info notices live in the app
 
@@ -69,7 +71,6 @@ Checked 2026-12-24 13:58 UTC. Feed generated 2026-12-24 13:56 UTC.
 - **BE** (info): Official entry info for Belgium was updated (Dec 18, 2026). Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).
 - **BG** (info): Official entry info for Bulgaria was updated (Dec 18, 2026). Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).
 - **CH** (info): Official entry info for Switzerland was updated (Dec 18, 2026). Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).
-- **CI** (info): Official entry info for Côte d'Ivoire was updated (Nov 9, 2026). New information about Ebola screening and health declarations when arriving in country (‘Entry requirements’ page).
 - **CN** (info): Official entry info for China was updated (Dec 2, 2026). Updated information about visa requirements, including the extension of the visa free policy for entry to China up until the end of 2028 ('Entry requirements' page).
 - **CZ** (info): Official entry info for Czechia was updated (Dec 18, 2026). Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).
 - **DE** (info): Official entry info for Germany was updated (Dec 18, 2026). Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).
@@ -105,7 +106,6 @@ Checked 2026-12-24 13:58 UTC. Feed generated 2026-12-24 13:56 UTC.
 - **SE** (info): Official entry info for Sweden was updated (Dec 18, 2026). Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).
 - **SI** (info): Official entry info for Slovenia was updated (Dec 18, 2026). Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).
 - **SK** (info): Official entry info for Slovakia was updated (Dec 18, 2026). Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).
-- **SZ** (info): Official entry info for Eswatini was updated (Nov 9, 2026). Updated information about visa requirements, LGBT+ travellers, road travel and conditions and the health risks you’ll face in Eswatini (‘Entry requirements’, ‘Safety and security’ and ‘Health’ pages).
 - **TH** (info): Official entry info for Thailand was updated (Dec 22, 2026). Updated information about taking vapes into Thailand (See ‘Taking cigarettes or vapes into Thailand’ on ‘Entry requirements’ page)
 - **TT** (info): Official entry info for Trinidad and Tobago was updated (Nov 11, 2026). New information about Arrival/Departure card (‘Entry requirements’ page).
 - **VA** (info): Official entry info for Italy was updated (Dec 18, 2026). Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).
