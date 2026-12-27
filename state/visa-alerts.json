@@ -1,34 +1,5 @@
 [
  {
-  "id": "diff-9fd50251a4eb387c",
-  "kind": "difference",
-  "date": "2026-11-26",
-  "country": "NZ",
-  "why": "The page gives the processing time as 80% within 3 weeks, not 2.5 weeks.",
-  "where": "sources/pathways/NZ.json (nz-working-holiday-usa)",
-  "app": "INZ says 80% decided within 2.5 weeks.",
-  "page": "80% within 3 weeks",
-  "url": "https://www.immigration.govt.nz/visas/usa-working-holiday-visa/"
- },
- {
-  "id": "diff-885c81434dfdc5aa",
-  "kind": "difference",
-  "date": "2026-11-26",
-  "country": "NZ",
-  "why": "The page says the route is closed to new applications, so the app presents a route that no longer accepts applicants.",
-  "where": "sources/pathways/NZ.json (nz-entrepreneur-work-visa)",
-  "app": "The route is listed as a work visa for people who want to set up or buy a business in New Zealand, implying it is available to apply for.",
-  "page": "The Entrepreneur Work Visa is closed to new applications. If you already hold this visa, you may apply to renew your visa.",
-  "url": "https://www.immigration.govt.nz/visas/entrepreneur-work-visa/"
- },
- {
-  "id": "moved-6553bc5d33177170-2026-11",
-  "kind": "moved",
-  "date": "2026-11-26",
-  "country": "VA",
-  "url": "https://www.vaticanstate.va/en/"
- },
- {
   "id": "diff-bc87f42ce0944980",
   "kind": "difference",
   "date": "2026-11-27",
@@ -1161,5 +1132,56 @@
   "app": "The 2026 pools are closed and 2027 pools should reopen later.",
   "page": "The 2027 IEC season is now open",
   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html"
+ },
+ {
+  "id": "diff-6a1a7d24a39a971a",
+  "kind": "difference",
+  "date": "2026-12-27",
+  "country": "FR",
+  "why": "The page sets the monthly resources threshold at €891.8, not €877.50.",
+  "where": "sources/pathways/FR.json (fr-student)",
+  "app": "Monthly income requirement is EUR 877.50.",
+  "page": "€891.8 per month",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en"
+ },
+ {
+  "id": "diff-b4dbb71b70bcd07e",
+  "kind": "difference",
+  "date": "2026-12-27",
+  "country": "FR",
+  "why": "The page gives €100 for validating the VLS-TS, not €150.",
+  "where": "sources/pathways/FR.json (fr-student)",
+  "app": "Visa validation costs EUR 150 once.",
+  "page": "You have to pay €100",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en"
+ },
+ {
+  "id": "diff-61772be6d3641d4c",
+  "kind": "difference",
+  "date": "2026-12-27",
+  "country": "EE",
+  "why": "This e-Residency page gives the same €3,960 figure as the Ministry, not about 4,500, so the app's note about a conflict is wrong.",
+  "where": "sources/pathways/EE.json (ee-digital-nomad-visa)",
+  "app": "The income note says the e-Residency site gives about 4,500 EUR per month, which disagrees with the Ministry's 3,960 EUR.",
+  "page": "Your income meets the minimum threshold of €3,960 monthly",
+  "url": "https://www.e-resident.gov.ee/nomadvisa/"
+ },
+ {
+  "id": "diff-c222ddbc994884c8",
+  "kind": "difference",
+  "date": "2026-12-27",
+  "country": "FR",
+  "why": "The page gives a higher annual resource threshold (18,023.34 EUR) than the app's 17,735.19 EUR.",
+  "where": "sources/pathways/FR.json (fr-visitor-long-stay)",
+  "app": "Minimum income requirement is 17,735.19 EUR per year (about 1,477.93 EUR net per month) for a single person.",
+  "page": "The minimum amount of resources required for a single person is €18,023.34   annual net.",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302?lang=en"
+ },
+ {
+  "id": "moved-d1ce7ce1c64a1b4c-2026-12",
+  "kind": "moved",
+  "date": "2026-12-27",
+  "country": "BY",
+  "url": "https://mfa.gov.by/en/visa/"
  }
 ]
