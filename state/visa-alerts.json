@@ -1,23 +1,5 @@
 [
  {
-  "id": "diff-bc87f42ce0944980",
-  "kind": "difference",
-  "date": "2026-11-27",
-  "country": "HK",
-  "why": "The page says dependants of people admitted to study cannot work without prior permission, so work is not unrestricted for every dependant on this route.",
-  "where": "sources/pathways/HK.json (hk-dependant)",
-  "app": "Work rights for this route are \"any\".",
-  "page": "are prohibited from taking up employment in the HKSAR unless they have obtained prior permission from the Director of Immigration",
-  "url": "https://www.immd.gov.hk/eng/services/visas/residence_as_dependant.html"
- },
- {
-  "id": "moved-e115edb2533231ae-2026-11",
-  "kind": "moved",
-  "date": "2026-11-27",
-  "country": "PR",
-  "url": "https://www.uscis.gov/"
- },
- {
   "id": "diff-06cb968ad2c18781",
   "kind": "difference",
   "date": "2026-11-28",
@@ -1183,5 +1165,45 @@
   "date": "2026-12-27",
   "country": "BY",
   "url": "https://mfa.gov.by/en/visa/"
+ },
+ {
+  "id": "moved-ebf023441afeae08-2026-12",
+  "kind": "moved",
+  "date": "2026-12-28",
+  "country": "LU",
+  "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration.html"
+ },
+ {
+  "id": "pass-CA-CG-E-2026-12-28",
+  "kind": "difference",
+  "date": "2026-12-28",
+  "country": "CG",
+  "why": "CA passport to Republic of the Congo: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for CA passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa (30 days), \"30 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Canadian_citizens"
+ },
+ {
+  "id": "pass-PS-CG-E-2026-12-28",
+  "kind": "difference",
+  "date": "2026-12-28",
+  "country": "CG",
+  "why": "PS passport to Republic of the Congo: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for PS passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa (30 days), \"30 days\"",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens"
+ },
+ {
+  "id": "pass-RW-SB-E-2026-12-28",
+  "kind": "difference",
+  "date": "2026-12-28",
+  "country": "SB",
+  "why": "RW passport to Solomon Islands: the weekly data changed from visa required to e-visa. The app says visa required",
+  "where": "Passport data for RW passports (add an override in sources/overrides.json if the app is wrong)",
+  "app": "visa required",
+  "page": "e-visa",
+  "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Rwandan_citizens"
  }
 ]

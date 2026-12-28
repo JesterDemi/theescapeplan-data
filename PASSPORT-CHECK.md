@@ -1,8 +1,8 @@
-# Passport cross-check, 2026-12-27
+# Passport cross-check, 2026-12-28
 
-Compared 39083 passport and country pairs with the weekly Wikipedia-based dataset (Riedel-David/Visa-requirements). They disagree on 4279 (10.9%). Most long-standing ones are differences in how the two sources label the same rule.
+Compared 39090 passport and country pairs with the weekly Wikipedia-based dataset (Riedel-David/Visa-requirements). They disagree on 4276 (10.9%). Most long-standing ones are differences in how the two sources label the same rule.
 
-Changed on their side since the last check and now disagreeing with the app: 0.
+Changed on their side since the last check and now disagreeing with the app: 3.
 
 Nothing was changed in the app. Check the official source, then add an override in `sources/overrides.json` if the app is wrong.
 
@@ -10,6 +10,9 @@ Nothing was changed in the app. Check the official source, then add an override 
 
 | Seen | Passport | Going to | App says | Weekly data was | Weekly data now |
 |---|---|---|---|---|---|
+| 2026-12-28 | CA | Republic of the Congo (CG) | visa required | visa required | e-visa (30 days) |
+| 2026-12-28 | PS | Republic of the Congo (CG) | visa required | visa required | e-visa (30 days) |
+| 2026-12-28 | RW | Solomon Islands (SB) | visa required | visa required | e-visa |
 | 2026-12-21 | AG | Ghana (GH) | visa required | visa required | online travel authorization (ETA) |
 | 2026-12-21 | IQ | Egypt (EG) | e-visa | visa-free | visa required |
 | 2026-12-21 | KN | Ghana (GH) | visa required | visa-free | online travel authorization (ETA) (90 days) |
