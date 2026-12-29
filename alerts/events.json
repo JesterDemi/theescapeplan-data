@@ -34,5 +34,17 @@
   "overallTo": 2,
   "levelNow": 2,
   "why": ""
+ },
+ {
+  "id": "adv-cu-2026-12-29-UK4",
+  "type": "advisory",
+  "code": "CU",
+  "date": "2026-12-29T03:11:14.080Z",
+  "title": "Travel advice raised for Cuba: now Level 4, Do not travel",
+  "body": "UK Foreign Office: Level 3 to Level 4 (Advises against all travel to the whole country). FCDO advises against all travel to Cuba",
+  "link": "https://www.gov.uk/foreign-travel-advice/cuba",
+  "overallFrom": 3,
+  "overallTo": 4,
+  "levelNow": 4
  }
 ]

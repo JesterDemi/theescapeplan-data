@@ -6,5 +6,6 @@
 <description>Travel advisory changes and entry-rule updates for Cuba.</description>
 <language>en-us</language>
 <atom:link href="https://raw.githubusercontent.com/JesterDemi/theescapeplan-data/main/alerts/cu.xml" rel="self" type="application/rss+xml"/>
+<item><title>Travel advice raised: now Level 4 🔴 Do not travel (was Level 3 🟠)</title><dc:creator>🇨🇺 Cuba</dc:creator><link>https://www.gov.uk/foreign-travel-advice/cuba</link><guid isPermaLink="false">adv-cu-2026-12-29-UK4</guid><pubDate>Tue, 29 Dec 2026 03:11:14 GMT</pubDate><category>Travel advice</category><description>UK Foreign Office: Level 3 to Level 4 (Advises against all travel to the whole country). FCDO advises against all travel to Cuba From The Escape Plan travel data. General information, not legal advice. Always check the official source before you travel.</description></item>
 </channel>
 </rss>
