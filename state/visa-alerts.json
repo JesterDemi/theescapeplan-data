@@ -1,23 +1,5 @@
 [
  {
-  "id": "diff-06cb968ad2c18781",
-  "kind": "difference",
-  "date": "2026-11-28",
-  "country": "ZW",
-  "why": "The page lists US$500 for the initial spouse permit, and US$300 applies only to the extension (and to each dependent).",
-  "where": "sources/pathways/ZW.json (zw-spouse-permit)",
-  "app": "Spouse residence permit fee is USD 300, paid once.",
-  "page": "Statutory non-refundable fee of US$500 and US$300/dependent.",
-  "url": "https://www.zimimmigration.gov.zw/?page_id=6980"
- },
- {
-  "id": "moved-d29f2272da3411a3-2026-11",
-  "kind": "moved",
-  "date": "2026-11-28",
-  "country": "AL",
-  "url": "https://e-albania.al"
- },
- {
   "id": "diff-ab4a16964d850f17",
   "kind": "difference",
   "date": "2026-11-29",
@@ -1205,5 +1187,111 @@
   "app": "visa required",
   "page": "e-visa",
   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Rwandan_citizens"
+ },
+ {
+  "id": "diff-1921738fe6283985",
+  "kind": "difference",
+  "date": "2026-12-29",
+  "country": "CN",
+  "why": "The page gives the end of the fee reduction as Dec 31, 2027, not Dec 31, 2026.",
+  "where": "sources/pathways/CN.json (cn-l-tourist)",
+  "app": "The reduced USD 140 single-entry rate for US passport holders is valid until Dec 31, 2026.",
+  "page": "will continue to reduce the visa fees until December 31, 2027",
+  "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202412/t20241227_11519914.htm"
+ },
+ {
+  "id": "diff-8328c6d5e15b67e6",
+  "kind": "difference",
+  "date": "2026-12-29",
+  "country": "CN",
+  "why": "The page gives the end of the fee reduction as Dec 31, 2027, not Dec 31, 2026.",
+  "where": "sources/pathways/CN.json (cn-m-business)",
+  "app": "The reduced USD 140 single-entry rate for US passport holders is valid until Dec 31, 2026.",
+  "page": "will continue to reduce the visa fees until December 31, 2027",
+  "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202412/t20241227_11519914.htm"
+ },
+ {
+  "id": "diff-50b4f91de1bda184",
+  "kind": "difference",
+  "date": "2026-12-29",
+  "country": "CN",
+  "why": "The page gives the end of the fee reduction as Dec 31, 2027, not Dec 31, 2026.",
+  "where": "sources/pathways/CN.json (cn-f-visit)",
+  "app": "The reduced USD 140 single-entry rate for US passport holders is valid until Dec 31, 2026.",
+  "page": "will continue to reduce the visa fees until December 31, 2027",
+  "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202412/t20241227_11519914.htm"
+ },
+ {
+  "id": "diff-97fefbac0c8e0027",
+  "kind": "difference",
+  "date": "2026-12-29",
+  "country": "CN",
+  "why": "The page gives the end of the fee reduction as Dec 31, 2027, not Dec 31, 2026.",
+  "where": "sources/pathways/CN.json (cn-z-work)",
+  "app": "The reduced USD 140 single-entry rate for US passport holders is valid until Dec 31, 2026.",
+  "page": "will continue to reduce the visa fees until December 31, 2027",
+  "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202412/t20241227_11519914.htm"
+ },
+ {
+  "id": "diff-fe3753c9e1f1b53a",
+  "kind": "difference",
+  "date": "2026-12-29",
+  "country": "CN",
+  "why": "The page gives the end of the fee reduction as Dec 31, 2027, not Dec 31, 2026.",
+  "where": "sources/pathways/CN.json (cn-x1-long-study)",
+  "app": "The reduced USD 140 single-entry rate for US passport holders is valid until Dec 31, 2026.",
+  "page": "will continue to reduce the visa fees until December 31, 2027",
+  "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202412/t20241227_11519914.htm"
+ },
+ {
+  "id": "diff-75fab279474ed038",
+  "kind": "difference",
+  "date": "2026-12-29",
+  "country": "CN",
+  "why": "The page gives the end of the fee reduction as Dec 31, 2027, not Dec 31, 2026.",
+  "where": "sources/pathways/CN.json (cn-x2-short-study)",
+  "app": "The reduced USD 140 single-entry rate for US passport holders is valid until Dec 31, 2026.",
+  "page": "will continue to reduce the visa fees until December 31, 2027",
+  "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202412/t20241227_11519914.htm"
+ },
+ {
+  "id": "diff-9285639d963c7008",
+  "kind": "difference",
+  "date": "2026-12-29",
+  "country": "CN",
+  "why": "The page gives the end of the fee reduction as Dec 31, 2027, not Dec 31, 2026.",
+  "where": "sources/pathways/CN.json (cn-q1-family-long)",
+  "app": "The reduced USD 140 single-entry rate for US passport holders is valid until Dec 31, 2026.",
+  "page": "will continue to reduce the visa fees until December 31, 2027",
+  "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202412/t20241227_11519914.htm"
+ },
+ {
+  "id": "diff-5af274f33a3701d5",
+  "kind": "difference",
+  "date": "2026-12-29",
+  "country": "CN",
+  "why": "The page gives the end of the fee reduction as Dec 31, 2027, not Dec 31, 2026.",
+  "where": "sources/pathways/CN.json (cn-q2-family-short)",
+  "app": "The reduced USD 140 single-entry rate for US passport holders is valid until Dec 31, 2026.",
+  "page": "will continue to reduce the visa fees until December 31, 2027",
+  "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202412/t20241227_11519914.htm"
+ },
+ {
+  "id": "diff-34d19bc5b1783fc8",
+  "kind": "difference",
+  "date": "2026-12-29",
+  "country": "MY",
+  "why": "The page's list of countries that must apply for a visa includes Myanmar, but the app's list leaves it out.",
+  "where": "sources/pathways/MY.json (my-visa-required-evisa)",
+  "app": "Lists the countries whose citizens need a visa before entering Malaysia. Myanmar is not on the list.",
+  "page": "Mozambique* Myanmar Nepal",
+  "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement/"
+ },
+ {
+  "id": "moved-e115edb2533231ae-2026-12",
+  "kind": "moved",
+  "date": "2026-12-29",
+  "country": "PR",
+  "url": "https://www.uscis.gov/"
  }
 ]

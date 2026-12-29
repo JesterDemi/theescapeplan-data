@@ -1,8 +1,8 @@
-# Passport cross-check, 2026-12-28
+# Passport cross-check, 2026-12-29
 
 Compared 39090 passport and country pairs with the weekly Wikipedia-based dataset (Riedel-David/Visa-requirements). They disagree on 4276 (10.9%). Most long-standing ones are differences in how the two sources label the same rule.
 
-Changed on their side since the last check and now disagreeing with the app: 3.
+Changed on their side since the last check and now disagreeing with the app: 0.
 
 Nothing was changed in the app. Check the official source, then add an override in `sources/overrides.json` if the app is wrong.
 
