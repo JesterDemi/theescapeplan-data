@@ -6,5 +6,6 @@
 <description>Travel advisory changes and entry-rule updates for Saudi Arabia.</description>
 <language>en-us</language>
 <atom:link href="https://raw.githubusercontent.com/JesterDemi/theescapeplan-data/main/alerts/sa.xml" rel="self" type="application/rss+xml"/>
+<item><title>Travel advice raised: now Level 4 🔴 Do not travel (was Level 3 🟠)</title><dc:creator>🇸🇦 Saudi Arabia</dc:creator><link>https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html</link><guid isPermaLink="false">adv-sa-2027-01-02-US4UK3</guid><pubDate>Sat, 02 Jan 2027 06:59:59 GMT</pubDate><category>Travel advice</category><description>US State Department: Level 3 to Level 4 (Do Not Travel). Do not travel to Saudi Arabia due to risk of drone and missile targeting of American interests by Iran and the Iranian-supported Houthis, armed conflict, terrorism, exit bans, and local laws regarding social media... UK Foreign Office: Level 2 to Level 3 (Advises against all but essential travel to the whole country). Information added on how British nationals can register their presence with the UK government to receive updates (‘Warnings and insurance’ page). From The Escape Plan travel data. General information, not legal advice. Always check the official source before you travel.</description></item>
 </channel>
 </rss>

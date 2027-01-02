@@ -6,5 +6,6 @@
 <description>Travel advisory changes and entry-rule updates for Palestinian Territories.</description>
 <language>en-us</language>
 <atom:link href="https://raw.githubusercontent.com/JesterDemi/theescapeplan-data/main/alerts/ps.xml" rel="self" type="application/rss+xml"/>
+<item><title>UK Foreign Office changed its advice (Level 2 to 3). Overall level stays Level 3 🟠 Reconsider travel.</title><dc:creator>🇵🇸 Palestinian Territories</dc:creator><link>https://www.gov.uk/foreign-travel-advice/palestine</link><guid isPermaLink="false">adv-ps-2027-01-02-UK3</guid><pubDate>Sat, 02 Jan 2027 06:59:59 GMT</pubDate><category>Travel advice</category><description>UK Foreign Office: Level 2 to Level 3 (Advises against all but essential travel to the whole country). Information added on how British nationals can register their presence with the UK government to receive updates (‘Warnings and insurance’ page). From The Escape Plan travel data. General information, not legal advice. Always check the official source before you travel.</description></item>
 </channel>
 </rss>
